@@ -1749,5 +1749,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-11-27T23:32:08Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 57.140.213.0/24",
+  "date": "2026-11-28",
+  "dateLabel": "sampled",
+  "count": 324,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"57.140.213.0/24\",\n  \"origin\": \"15169,19527\",\n  \"time\": \"2024-10-11T08:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"57.140.213.0/24\",\n  \"origin\": \"19527\",\n  \"time\": \"2026-11-28T16:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 324,\n   \"total_ris_peers\": 324\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 15169,\n   \"route_objects\": [\n    \"RADB\"\n   ]\n  },\n  {\n   \"origin\": 19527,\n   \"route_objects\": [\n    \"RADB\"\n   ]\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/57.140.213.0/24",
+  "query": "RIPEstat routing-status 57.140.213.0/24",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-11-28T17:41:07Z"
  }
 ]

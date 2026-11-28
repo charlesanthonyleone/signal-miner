@@ -35,5 +35,29 @@
 "q": 2,
 "found": "2026-11-26",
 "via": "bing rss discovery (auto-verified)"
+},
+{
+"root": "https://sprott.physics.wisc.edu/wop/Movies/",
+"kw": "movies",
+"n": 29,
+"q": 3,
+"found": "2026-11-28",
+"via": "bing rss discovery (auto-verified)"
+},
+{
+"root": "https://www.private-eye.co.uk/flv/movies/",
+"kw": "movies",
+"n": 198,
+"q": 3,
+"found": "2026-11-28",
+"via": "bing rss discovery (auto-verified)"
+},
+{
+"root": "https://cim.mcgill.ca/~rmsl/Index/Movies/",
+"kw": "movies",
+"n": 31,
+"q": 2,
+"found": "2026-11-28",
+"via": "bing rss discovery (auto-verified)"
 }
 ]
