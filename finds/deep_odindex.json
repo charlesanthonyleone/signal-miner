@@ -95226,5 +95226,257 @@
    ]
   ],
   "mined_at": "2026-11-28T23:54:54Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-7-cinnamon-64bit.iso",
+  "date": "2025-10-07 16:21",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.8G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-7-cinnamon-64bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 2.8G \u00b7 2025-10-07 16:21 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "sha256sum.txt",
+  "date": "2025-10-09 14:16",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "644",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/sha256sum.txt",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 644 \u00b7 2025-10-09 14:16 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-6-cinnamon-64bit.iso",
+  "date": "2023-09-22 16:26",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.5G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-6-cinnamon-64bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 2.5G \u00b7 2023-09-22 16:26 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-4-cinnamon-64bit.iso",
+  "date": "2020-03-15 03:40",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.9G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-4-cinnamon-64bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.9G \u00b7 2020-03-15 03:40 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-5-cinnamon-32bit.iso",
+  "date": "2022-03-12 02:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.9G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-5-cinnamon-32bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.9G \u00b7 2022-03-12 02:00 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-5-cinnamon-64bit.iso",
+  "date": "2022-03-11 20:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.9G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-5-cinnamon-64bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.9G \u00b7 2022-03-11 20:53 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-4-cinnamon-32bit.iso",
+  "date": "2020-03-15 03:37",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.8G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-4-cinnamon-32bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.8G \u00b7 2020-03-15 03:37 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "sha256sum.txt.gpg",
+  "date": "2025-10-09 14:16",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "833",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/sha256sum.txt.gpg",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 833 \u00b7 2025-10-09 14:16 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "lmde-6-cinnamon-32bit.iso",
+  "date": "2023-09-22 17:07",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.5G",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/linuxmint/debian/lmde-6-cinnamon-32bit.iso",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 2.5G \u00b7 2023-09-22 17:07 \u00b7 in https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/linuxmint/debian/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/linuxmint/debian/"
+   ]
+  ],
+  "mined_at": "2026-11-29T07:42:29Z"
  }
 ]

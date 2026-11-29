@@ -6853,5 +6853,63 @@
   ],
   "skin": null,
   "mined_at": "2026-11-27T13:02:42Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "TNG.jpg",
+  "date": "2002-10-22 10:24",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.6K",
+  "ftype": "image",
+  "host": "ftp.sunet.se",
+  "thumb": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/TNG.jpg",
+  "kind": "img",
+  "src": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/TNG.jpg",
+  "gated": true,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/TNG.jpg",
+  "mime": "image/*",
+  "query": "open-dir descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "image \u00b7 2.6K \u00b7 2002-10-22 10:24 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/"
+   ]
+  ],
+  "skin": 0.0,
+  "mined_at": "2026-11-29T07:44:31Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "metallog.gif",
+  "date": "2000-08-26 08:07",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.7K",
+  "ftype": "image",
+  "host": "ftp.sunet.se",
+  "thumb": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/metallog.gif",
+  "kind": "img",
+  "src": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/metallog.gif",
+  "gated": true,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/metallog.gif",
+  "mime": "image/*",
+  "query": "open-dir descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "image \u00b7 4.7K \u00b7 2000-08-26 08:07 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/tv+movies/warriors/"
+   ]
+  ],
+  "skin": 0.008,
+  "mined_at": "2026-11-29T07:44:31Z"
  }
 ]
