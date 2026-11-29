@@ -1838,5 +1838,25 @@
   "inventor": "Uday Kiran V. Illindala",
   "module": "immortal",
   "mined_at": "2026-11-27T01:54:22Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Use of cellular extracts for skin rejuvenation",
+  "date": "2019-09-17",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CA2894448C/en",
+  "query": "google patents q=\"rejuvenation\" cpc=A61K35 before 1960",
+  "extra": "patent CA2894448C \u00b7 inventor Runhild Gammelsaeter",
+  "patent_number": "CA2894448C",
+  "inventor": "Runhild Gammelsaeter",
+  "module": "immortal",
+  "mined_at": "2026-11-29T00:08:22Z"
  }
 ]

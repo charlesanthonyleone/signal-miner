@@ -10238,5 +10238,25 @@
   "inventor": "Hildebrand Max",
   "module": "modernuse",
   "mined_at": "2026-11-28T08:06:32Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Pneumatic tube system with at least one tongue switch",
+  "date": "1971-06-24",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/DE1801101C2/en",
+  "query": "google patents q=\"pneumatic tube\" cpc=B65G51 before 1980",
+  "extra": "patent DE1801101C2 \u00b7 inventor Kardinal Hans-Joachim",
+  "patent_number": "DE1801101C2",
+  "inventor": "Kardinal Hans-Joachim",
+  "module": "modernuse",
+  "mined_at": "2026-11-29T00:08:09Z"
  }
 ]
