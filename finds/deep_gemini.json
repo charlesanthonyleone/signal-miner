@@ -6526,5 +6526,29 @@
    ]
   ],
   "mined_at": "2026-11-27T12:41:45Z"
+ },
+ {
+  "source": "Geminispace",
+  "title": "zombie.txt.gmi",
+  "url": "https://portal.mozz.us/gemini/gem.snork.ca/textfiles.com/occult/OTO/zombie.txt.gmi",
+  "gemini": "gemini://gem.snork.ca/textfiles.com/occult/OTO/zombie.txt.gmi",
+  "date": "",
+  "dateLabel": "",
+  "count": 3968,
+  "countLabel": "chars read",
+  "kind": "text",
+  "thumb": "",
+  "host": "gem.snork.ca",
+  "preview": "** ZOMBIE.TXT **\r\n\r\nZOMBIE MAGICK -- AN OPINION\r\n\r\n        I guess this is an article I've wanted to write\r\nfor some time. It seems to me that there is a lot of\r\noccult misinformation being bantered about. And a lot\r\nof people are not being very nice about it. What I\r\nwrite here is from the standpoint of an insider within\r\nthe occult community. I've noticed some very questionable\r\npractices. Unfortunately, there doesn't seem to be much\r\nthat we can do to put a stop to them.\r\n        Some of the more vocal members of the Christian\r\ncommunity do speak out against the occult. Unfortunately,\r\nthose that do are speaking out against *all* the occult.\r\nThey are missing the point completely. I feel there is\r\nabsolutely nothing wrong with the occult or 'new age'\r\n(so called) per se, but there is indeed a problem with\r\n*some* of it. For those who use the Christian Bible\r\nas a rationalization for their condemnation of anything\r\noccult (or anything else which they don't understand\r\nor don't agree with) I can only hope they will study\r\nand think more deeply on the matter. I suggest that\r\neven the Bible does not condemn occultism in general,\r\nbut that it is critical regarding certain *types of\r\n",
+  "query": "gemini search \"occult\"",
+  "kw": "occult",
+  "extra": "capsule: gem.snork.ca \u00b7 read via Gemini protocol (port 1965)",
+  "links": [
+   [
+    "gemini:// link",
+    "gemini://gem.snork.ca/textfiles.com/occult/OTO/zombie.txt.gmi"
+   ]
+  ],
+  "mined_at": "2026-11-29T18:06:07Z"
  }
 ]

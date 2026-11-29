@@ -8078,5 +8078,25 @@
   "inventor": "Lukas Grundner",
   "module": "wartech",
   "mined_at": "2026-11-29T00:08:08Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Remote pathogen eradication",
+  "date": "2023-01-17",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US11554187B2/en",
+  "query": "google patents q=\"death ray\" before 2000",
+  "extra": "patent US11554187B2 \u00b7 inventor Israel Nissenbaum",
+  "patent_number": "US11554187B2",
+  "inventor": "Israel Nissenbaum",
+  "module": "wartech",
+  "mined_at": "2026-11-29T18:09:58Z"
  }
 ]
