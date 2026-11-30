@@ -9040,5 +9040,109 @@
    ]
   ],
   "mined_at": "2026-11-29T18:03:46Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "0bf9a670.jpg",
+  "date": "2001-06-20",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "6 KB",
+  "ftype": "image/jpeg",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20010620141733im_/http://members.tripod.com:80/P-Wee/0bf9a670.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20010620141733im_/http://members.tripod.com:80/P-Wee/0bf9a670.jpg",
+  "url": "https://web.archive.org/web/20010620141733/http://members.tripod.com:80/P-Wee/0bf9a670.jpg",
+  "query": "CDX members.tripod.com/p* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 6606 bytes \u00b7 originally at http://members.tripod.com:80/P-Wee/0bf9a670.jpg",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/P-Wee/0bf9a670.jpg"
+   ]
+  ],
+  "mined_at": "2026-11-30T00:30:23Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "nyanyi_di_suatu_majlis.jpg",
+  "date": "2025-12-21",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "28 KB",
+  "ftype": "image/jpeg",
+  "host": "members.tripod.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20251221220915im_/https://members.tripod.com/p.ramlee_project2/nyanyi_di_suatu_majlis.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20251221220915im_/https://members.tripod.com/p.ramlee_project2/nyanyi_di_suatu_majlis.jpg",
+  "url": "https://web.archive.org/web/20251221220915/https://members.tripod.com/p.ramlee_project2/nyanyi_di_suatu_majlis.jpg",
+  "query": "CDX members.tripod.com/p* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 29532 bytes \u00b7 originally at https://members.tripod.com/p.ramlee_project2/nyanyi_di_suatu_majlis.jpg",
+  "extra": "original host: members.tripod.com (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "https://members.tripod.com/p.ramlee_project2/nyanyi_di_suatu_majlis.jpg"
+   ]
+  ],
+  "mined_at": "2026-11-30T00:30:23Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "top2.gif",
+  "date": "2026-04-17",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "10 KB",
+  "ftype": "image/gif",
+  "host": "www.members.tripod.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20260417222501im_/https://www.members.tripod.com/p.gandolfo/top2.gif",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20260417222501im_/https://www.members.tripod.com/p.gandolfo/top2.gif",
+  "url": "https://web.archive.org/web/20260417222501/https://www.members.tripod.com/p.gandolfo/top2.gif",
+  "query": "CDX members.tripod.com/p* mimetype image/(gif|jpeg|png)",
+  "preview": "image/gif \u00b7 10768 bytes \u00b7 originally at https://www.members.tripod.com/p.gandolfo/top2.gif",
+  "extra": "original host: www.members.tripod.com (offline) \u00b7 image/gif",
+  "links": [
+   [
+    "original URL",
+    "https://www.members.tripod.com/p.gandolfo/top2.gif"
+   ]
+  ],
+  "mined_at": "2026-11-30T00:30:23Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "Fotog.jpg",
+  "date": "2026-04-15",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "29 KB",
+  "ftype": "image/jpeg",
+  "host": "www.members.tripod.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20260415210427im_/https://www.members.tripod.com/p.gandolfo/Fotog.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20260415210427im_/https://www.members.tripod.com/p.gandolfo/Fotog.jpg",
+  "url": "https://web.archive.org/web/20260415210427/https://www.members.tripod.com/p.gandolfo/Fotog.jpg",
+  "query": "CDX members.tripod.com/p* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 30424 bytes \u00b7 originally at https://www.members.tripod.com/p.gandolfo/Fotog.jpg",
+  "extra": "original host: www.members.tripod.com (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "https://www.members.tripod.com/p.gandolfo/Fotog.jpg"
+   ]
+  ],
+  "mined_at": "2026-11-30T00:30:23Z"
  }
 ]
