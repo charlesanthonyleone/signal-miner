@@ -1817,5 +1817,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-11-30T00:29:34Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 104.116.245.0/24",
+  "date": "2026-11-30",
+  "dateLabel": "sampled",
+  "count": 323,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "10.9 km \u00b7 Mariana",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"104.116.245.0/24\",\n  \"origin\": \"20940\",\n  \"time\": \"2016-02-17T00:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"104.116.245.0/24\",\n  \"origin\": \"20940\",\n  \"time\": \"2026-11-30T08:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 323,\n   \"total_ris_peers\": 324\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 20940,\n   \"route_objects\": [\n    \"ARIN\"\n   ]\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/104.116.245.0/24",
+  "query": "RIPEstat routing-status 104.116.245.0/24",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-11-30T13:56:45Z"
  }
 ]

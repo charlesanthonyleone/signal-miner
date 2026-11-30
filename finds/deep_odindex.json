@@ -95674,5 +95674,1209 @@
    ]
   ],
   "mined_at": "2026-11-30T00:35:24Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "trace",
+  "date": "2026-11-30 02:45",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "11",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/videolan/trace",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 11 \u00b7 2026-11-30 02:45 \u00b7 in https://mirror.aarnet.edu.au/pub/videolan/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/videolan/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/videolan/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "timestamp.chk",
+  "date": "2026-11-30 10:33",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "32",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/experimental/timestamp.chk",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 32 \u00b7 2026-11-30 10:33 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/experimental/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/experimental/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/experimental/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261129.tar.bz2",
+  "date": "2026-11-30 00:45",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "56M",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261129.tar.bz2",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 56M \u00b7 2026-11-30 00:45 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261126.tar.bz2.gpgsig",
+  "date": "2026-11-27 00:51",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.0K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261126.tar.bz2.gpgsig",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.0K \u00b7 2026-11-27 00:51 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-EN.iso.sha1.asc",
+  "date": "2013-09-17 21:15",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "336",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-EN.iso.sha1.asc",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 336 \u00b7 2013-09-17 21:15 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "gentoo-20261128.tar.xz.umd5sum",
+  "date": "2026-11-29 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "54",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/gentoo-20261128.tar.xz.umd5sum",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 54 \u00b7 2026-11-29 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-DE.iso.md5",
+  "date": "2013-09-17 21:15",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "83",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-DE.iso.md5",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 83 \u00b7 2013-09-17 21:15 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261125.tar.bz2.umd5sum",
+  "date": "2026-11-26 00:51",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "55",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261125.tar.bz2.umd5sum",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 55 \u00b7 2026-11-26 00:51 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ADRIANE-KNOPPIX_V7.2.0gCD-2013-07-28-EN.iso.md5.asc",
+  "date": "2013-08-22 13:31",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "323",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/ADRIANE-KNOPPIX_V7.2.0gCD-2013-07-28-EN.iso.md5.asc",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 323 \u00b7 2013-08-22 13:31 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "gentoo-20261127.tar.xz.gpgsig",
+  "date": "2026-11-28 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.0K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/gentoo-20261127.tar.xz.gpgsig",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.0K \u00b7 2026-11-28 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V7.2.0CD-2013-06-16-EN.iso.md5",
+  "date": "2013-06-24 22:38",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "69",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V7.2.0CD-2013-06-16-EN.iso.md5",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 69 \u00b7 2013-06-24 22:38 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V7.0.5bootonly-2012-12-21-EN.iso.sha1",
+  "date": "2012-12-22 00:49",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "83",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V7.0.5bootonly-2012-12-21-EN.iso.sha1",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 83 \u00b7 2012-12-22 00:49 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261129.tar.xz.gpgsig",
+  "date": "2026-11-30 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.0K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261129.tar.xz.gpgsig",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.0K \u00b7 2026-11-30 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-DE.iso.sha1.asc",
+  "date": "2013-09-17 21:15",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "336",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/ADRIANE-KNOPPIX_V7.2.0bootonly-2013-07-28-DE.iso.sha1.asc",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 336 \u00b7 2013-09-17 21:15 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261127.tar.bz2.gpgsig",
+  "date": "2026-11-28 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.0K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261127.tar.bz2.gpgsig",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.0K \u00b7 2026-11-28 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "gentoo-20261124.tar.xz",
+  "date": "2026-11-25 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "48M",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/gentoo-20261124.tar.xz",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 48M \u00b7 2026-11-25 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261128.tar.bz2.md5sum",
+  "date": "2026-11-29 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "59",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261128.tar.bz2.md5sum",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 59 \u00b7 2026-11-29 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261127.tar.xz.umd5sum",
+  "date": "2026-11-28 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "55",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261127.tar.xz.umd5sum",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 55 \u00b7 2026-11-28 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-latest.tar.bz2",
+  "date": "2026-11-30 00:45",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "56M",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-latest.tar.bz2",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 56M \u00b7 2026-11-30 00:45 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V7.0.5bootonly-2012-12-21-EN.iso.sha1.asc",
+  "date": "2012-12-22 00:56",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "328",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V7.0.5bootonly-2012-12-21-EN.iso.sha1.asc",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 328 \u00b7 2012-12-22 00:56 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "knoppix-cheatcodes.txt",
+  "date": "2013-06-26 13:51",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "9.7K",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/knoppix-cheatcodes.txt",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 9.7K \u00b7 2013-06-26 13:51 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261123.tar.xz",
+  "date": "2026-11-24 00:49",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "49M",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261123.tar.xz",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 49M \u00b7 2026-11-24 00:49 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "dpkg-l-cd-720.txt",
+  "date": "2013-06-26 13:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "174K",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/dpkg-l-cd-720.txt",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 174K \u00b7 2013-06-26 13:50 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261123.tar.bz2.umd5sum",
+  "date": "2026-11-24 00:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "55",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261123.tar.bz2.umd5sum",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 55 \u00b7 2026-11-24 00:53 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V7.2.0bootonly-2013-06-16-EN.iso.md5.asc",
+  "date": "2013-06-24 22:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "320",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V7.2.0bootonly-2013-06-16-EN.iso.md5.asc",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 320 \u00b7 2013-06-24 22:43 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ADRIANE_KNOPPIX_V7.0.5CD-2012-12-21-EN.iso.md5",
+  "date": "2012-12-22 00:44",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "77",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/ADRIANE_KNOPPIX_V7.0.5CD-2012-12-21-EN.iso.md5",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 77 \u00b7 2012-12-22 00:44 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "portage-20261129.tar.bz2.gpgsig",
+  "date": "2026-11-30 00:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.0K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/portage-20261129.tar.bz2.gpgsig",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.0K \u00b7 2026-11-30 00:50 \u00b7 in https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/gentoo/snapshots/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/gentoo/snapshots/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V9.1CD-2021-01-25-DE.iso.sha256",
+  "date": "2021-02-19 01:30",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "99",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V9.1CD-2021-01-25-DE.iso.sha256",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 99 \u00b7 2021-02-19 01:30 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "KNOPPIX_V9.1CD-2021-01-25-EN.iso.md5",
+  "date": "2021-02-19 03:24",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "67",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/knoppix/KNOPPIX_V9.1CD-2021-01-25-EN.iso.md5",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 67 \u00b7 2021-02-19 03:24 \u00b7 in https://mirror.aarnet.edu.au/pub/knoppix/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/knoppix/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/knoppix/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enochban.rit",
+  "date": "1992-12-02 07:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.3K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enochban.rit",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 5.3K \u00b7 1992-12-02 07:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enocorat.rit",
+  "date": "1992-12-02 07:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "9.1K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enocorat.rit",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 9.1K \u00b7 1992-12-02 07:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enochian.doc",
+  "date": "1991-11-07 11:05",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.6K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enochian.doc",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 5.6K \u00b7 1991-11-07 11:05 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Liber418a.ps",
+  "date": "1992-11-30 16:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "277K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/Liber418a.ps",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 277K \u00b7 1992-11-30 16:53 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enochhex.rit",
+  "date": "1992-12-02 07:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.1K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enochhex.rit",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 2.1K \u00b7 1992-12-02 07:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enochcup.rit",
+  "date": "1992-12-02 07:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.4K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enochcup.rit",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 1.4K \u00b7 1992-12-02 07:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enocsys.doc",
+  "date": "1991-03-11 17:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.6K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enocsys.doc",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 5.6K \u00b7 1991-03-11 17:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "INFO.ascii",
+  "date": "1991-03-20 00:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "472",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/INFO.ascii",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 472 \u00b7 1991-03-20 00:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "air.pic",
+  "date": "1990-12-29 13:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "26K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/air.pic",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 26K \u00b7 1990-12-29 13:43 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enocmeth.txt",
+  "date": "1991-11-07 11:06",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "13K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enocmeth.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 13K \u00b7 1991-11-07 11:06 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enocdic.txt",
+  "date": "1991-03-12 09:36",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "17K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enocdic.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 17K \u00b7 1991-03-12 09:36 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enochgem.rit",
+  "date": "1992-12-02 07:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "23K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enochgem.rit",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 23K \u00b7 1992-12-02 07:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "enocpent.txt",
+  "date": "1991-11-07 11:06",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.1K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/enocpent.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 2.1K \u00b7 1991-11-07 11:06 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tablet.pic",
+  "date": "1990-12-29 09:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "23K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/tablet.pic",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 23K \u00b7 1990-12-29 09:04 \u00b7 in https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/hermetica/enochia/"
+   ]
+  ],
+  "mined_at": "2026-11-30T13:58:34Z"
  }
 ]

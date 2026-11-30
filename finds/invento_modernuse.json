@@ -10558,5 +10558,25 @@
   "inventor": "Georg Ramisch",
   "module": "modernuse",
   "mined_at": "2026-11-30T00:40:55Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Automatic empty carrier storage, retrieval and distribution system",
+  "date": "2010-07-06",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US7751930B2/en",
+  "query": "google patents q=\"pneumatic tube\" cpc=B65G51 before 2000",
+  "extra": "patent US7751930B2 \u00b7 inventor Fred M. Valerino, Sr.",
+  "patent_number": "US7751930B2",
+  "inventor": "Fred M. Valerino, Sr.",
+  "module": "modernuse",
+  "mined_at": "2026-11-30T14:00:31Z"
  }
 ]

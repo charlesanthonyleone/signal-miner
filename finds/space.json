@@ -5888,5 +5888,43 @@
   "extra": "center KSC \u00b7 nasa_id KSC-06pd0088 \u00b7 keywords Atlas V, Pluto, New Horizons",
   "module": "space",
   "mined_at": "2026-11-30T00:29:34Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "ARC-2009-ACD09-0108-045",
+  "date": "2009-02-08",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "10.9 km \u00b7 Mariana",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/ARC-2009-ACD09-0108-045/ARC-2009-ACD09-0108-045~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/ARC-2009-ACD09-0108-045/ARC-2009-ACD09-0108-045~thumb.jpg",
+  "preview": "An SUV-sized Asteroid 2008TC# Impacts on October 7, 2008 in the Nubian Desert, Northern Sudan: Dr. Peter Jenniskens, NASA/SETI joined Muawia Shaddas of the University of Khartoum in leading an expedition on a search for samples.  searching in the desert  Photo Credit: NASA/SETI/P. Jenniskens",
+  "url": "https://images.nasa.gov/details/ARC-2009-ACD09-0108-045",
+  "query": "images-api.nasa.gov q=\"SETI\"",
+  "extra": "center ARC \u00b7 nasa_id ARC-2009-ACD09-0108-045 \u00b7 keywords Asteroid",
+  "module": "space",
+  "mined_at": "2026-11-30T13:56:46Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "ARC-2009-ACD09-0108-021",
+  "date": "2009-02-08",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/ARC-2009-ACD09-0108-021/ARC-2009-ACD09-0108-021~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/ARC-2009-ACD09-0108-021/ARC-2009-ACD09-0108-021~thumb.jpg",
+  "preview": "An SUV-sized Asteroid 2008TC# Impacts on October 7, 2008 in the Nubian Desert, Northern Sudan: Dr. Peter Jenniskens, NASA/SETI joined Muawia Shaddas of the University of Khartoum in leading an expedition on a search for samples.  (meteorite 3rd)  Photo Credit: NASA/SETI/P. Jenniskens",
+  "url": "https://images.nasa.gov/details/ARC-2009-ACD09-0108-021",
+  "query": "images-api.nasa.gov q=\"SETI\"",
+  "extra": "center ARC \u00b7 nasa_id ARC-2009-ACD09-0108-021 \u00b7 keywords Asteroid",
+  "module": "space",
+  "mined_at": "2026-11-30T13:56:46Z"
  }
 ]
