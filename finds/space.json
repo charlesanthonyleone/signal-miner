@@ -5926,5 +5926,43 @@
   "extra": "center ARC \u00b7 nasa_id ARC-2009-ACD09-0108-021 \u00b7 keywords Asteroid",
   "module": "space",
   "mined_at": "2026-11-30T13:56:46Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "KSC-06pd0090",
+  "date": "2006-01-19",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "6 km \u00b7 hadal",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/KSC-06pd0090/KSC-06pd0090~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/KSC-06pd0090/KSC-06pd0090~thumb.jpg",
+  "preview": "KENNEDY SPACE CENTER, FLA.  \u2014  Spectators and photographers enjoy the view as the NASA New Horizons spacecraft clears the horizon six seconds into the launch (as seen on the countdown clock at left). The spacecraft lifted off on time at 2 p.m. EST aboard an Atlas V rocket from Complex 41 on Cape Canaveral Air Force Station in Florida.  This was the third launch attempt in as many days after scrubs due to weather concerns.   The compact, 1,050-pound piano-sized probe will get a boost from a kick-",
+  "url": "https://images.nasa.gov/details/KSC-06pd0090",
+  "query": "images-api.nasa.gov q=\"radio telescope\"",
+  "extra": "center KSC \u00b7 nasa_id KSC-06pd0090 \u00b7 keywords Atlas V, Pluto, New Horizons",
+  "module": "space",
+  "mined_at": "2026-12-01T05:54:45Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "The most crowded place in the Milky Way",
+  "date": "2015-01-08",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "3 km \u00b7 abyssal",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o/hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o/hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o~thumb.jpg",
+  "preview": "This new NASA/ESA Hubble Space Telescope image presents the Arches Cluster, the densest known star cluster in the Milky Way. It is located about 25 000 light-years from Earth in the constellation of Sagittarius (The Archer), close to the heart of our galaxy, the Milky Way. It is, like its neighbour the Quintuplet Cluster, a fairly young astronomical object at between two and four million years old. The Arches cluster is so dense that in a region with a radius equal to the distance between the Su",
+  "url": "https://images.nasa.gov/details/hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o",
+  "query": "images-api.nasa.gov q=\"radio telescope\"",
+  "extra": "center GSFC \u00b7 nasa_id hubble-peers-into-the-most-crowded-place-in-the-milky-way_18051161100_o \u00b7 keywords Arches Cluster, Arches Star Cluster",
+  "module": "space",
+  "mined_at": "2026-12-01T05:54:45Z"
  }
 ]

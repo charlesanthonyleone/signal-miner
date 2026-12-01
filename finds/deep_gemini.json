@@ -6550,5 +6550,29 @@
    ]
   ],
   "mined_at": "2026-11-29T18:06:07Z"
+ },
+ {
+  "source": "Geminispace",
+  "title": "gnews389.occ.gmi",
+  "url": "https://portal.mozz.us/gemini/gem.snork.ca/textfiles.com/occult/OTO/gnews389.occ.gmi",
+  "gemini": "gemini://gem.snork.ca/textfiles.com/occult/OTO/gnews389.occ.gmi",
+  "date": "",
+  "dateLabel": "",
+  "count": 8190,
+  "countLabel": "chars read",
+  "kind": "text",
+  "thumb": "",
+  "host": "gem.snork.ca",
+  "preview": "GNOSTICS AND TEMPLARS\r\n\r\n(by Bishop T Dionysus)\r\n\r\n        In the last issue of the Gnostic Gnews we read some comments\r\n        written by Bishop Bill Heidrick on the history of the Ecclesia\r\n        Gnostica Catholica.  Since this sort of article is exactly what\r\n        I would like to see more of in the pages of the Gnostic Gnews I\r\n        decided to pipe up with some results of my own researches and,\r\n        as is my notorious wont, a few controversial comments on history\r\n        and organizational management.  These are all the personal\r\n        opinions of one Bishop.\r\n\r\n        I challenge you to reject my dogmas just as fiercely as I reject\r\n        the dogmas of others!\r\n\r\n        Bill has already described the development of the Gnostic\r\n        Catholic Church out of the Old Catholic \"Wandering\" Episcopate;\r\n        more details of which may be found in Peter F. Anson's Bishops\r\n        at Large.  He has also effectively described the organization of\r\n        the now-moribund non-profit corporation Ecclesia Gnostica\r\n        Catholica.  So I shall concentrate on two other areas: firstly,\r\n        the historical connection between the O.T.O. and the Gnostic\r\n        C",
+  "query": "gemini search \"gnostic\"",
+  "kw": "gnostic",
+  "extra": "capsule: gem.snork.ca \u00b7 read via Gemini protocol (port 1965)",
+  "links": [
+   [
+    "gemini:// link",
+    "gemini://gem.snork.ca/textfiles.com/occult/OTO/gnews389.occ.gmi"
+   ]
+  ],
+  "mined_at": "2026-12-01T05:58:37Z"
  }
 ]

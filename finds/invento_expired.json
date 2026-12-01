@@ -10338,5 +10338,25 @@
   "inventor": "Jack A Partington",
   "module": "expired",
   "mined_at": "2026-11-29T00:08:06Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Food container with ladle holding structure",
+  "date": "1999-04-27",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US5897020A/en",
+  "query": "google patents q=\"kitchen utensil\" cpc=A47J before 2000",
+  "extra": "patent US5897020A \u00b7 inventor Shu Lien Liu",
+  "patent_number": "US5897020A",
+  "inventor": "Shu Lien Liu",
+  "module": "expired",
+  "mined_at": "2026-12-01T05:58:39Z"
  }
 ]

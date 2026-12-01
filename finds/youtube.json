@@ -13303,5 +13303,35 @@
   "query": "ytsearch \"home movie 8mm 1965\" views<=500",
   "extra": "category: old film \u00b7 436s",
   "mined_at": "2026-11-30T13:56:48Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "1999 JC Penney's \"The Holiday Jewelry Sale\"  TV Commercial",
+  "date": "",
+  "dateLabel": "",
+  "count": 204,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/6-Fzx44gw5U/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/6-Fzx44gw5U",
+  "url": "https://www.youtube.com/watch?v=6-Fzx44gw5U",
+  "query": "ytsearch \"1970s tv commercial 1999\" views<=500",
+  "extra": "category: old tv \u00b7 16s",
+  "mined_at": "2026-12-01T05:54:47Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "1976 Mattel Space 1999 Eagle 1 Spaceship TV Commercial. #VintageToys #70s",
+  "date": "",
+  "dateLabel": "",
+  "count": 97,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/Cj1qPtQGyUs/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/Cj1qPtQGyUs",
+  "url": "https://www.youtube.com/watch?v=Cj1qPtQGyUs",
+  "query": "ytsearch \"1970s tv commercial 1999\" views<=500",
+  "extra": "category: old tv \u00b7 30s",
+  "mined_at": "2026-12-01T05:54:47Z"
  }
 ]
