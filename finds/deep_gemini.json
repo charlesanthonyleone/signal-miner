@@ -6574,5 +6574,29 @@
    ]
   ],
   "mined_at": "2026-12-01T05:58:37Z"
+ },
+ {
+  "source": "Geminispace",
+  "title": "Ritual",
+  "url": "https://portal.mozz.us/gemini/gemi.dev/cgi-bin/wp.cgi/view?Ritual",
+  "gemini": "gemini://gemi.dev/cgi-bin/wp.cgi/view?Ritual",
+  "date": "",
+  "dateLabel": "",
+  "count": 8161,
+  "countLabel": "chars read",
+  "kind": "text",
+  "thumb": "",
+  "host": "gemi.dev",
+  "preview": "# Ritual\n=> /cgi-bin/wp.cgi/images?Ritual Gallery: 15 images\n=> /cgi-bin/wp.cgi/search?Ritual Other articles that mention 'Ritual'\n\n=> /cgi-bin/wp.cgi/media/media.jpg?https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffa%2FGandrung_banyuwangi.jpg%2F500px-Gandrung_banyuwangi.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail A Javanese ritual dance dedicated to the goddess of rice and fertility, Dewi Sri\nA ritual is a repeated, structured sequence of actions or behaviors that alters the internal or external state of an individual, group, or environment, regardless of conscious understanding, emotional context, or symbolic meaning. Traditionally associated with gestures, words, or revered objects, rituals also occur in non-human species, such as elephant mourning or corvid object-leaving. They may be prescribed by tradition, including religious practices, and are often characterized by formalism, traditionalism, rule-governance, and performance.\n\nRituals are a feature of all known human societies. They include not only the worship rites and sacraments of organized religions and cults, but also rites of passage, atonement and purif",
+  "query": "gemini search \"ritual\"",
+  "kw": "ritual",
+  "extra": "capsule: gemi.dev \u00b7 read via Gemini protocol (port 1965)",
+  "links": [
+   [
+    "gemini:// link",
+    "gemini://gemi.dev/cgi-bin/wp.cgi/view?Ritual"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:58:17Z"
  }
 ]

@@ -98250,5 +98250,397 @@
    ]
   ],
   "mined_at": "2026-12-01T05:57:03Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "default.html",
+  "date": "2014-11-11 09:48",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.0K",
+  "ftype": "text",
+  "host": "straightaheaddeliverycorp.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://straightaheaddeliverycorp.com/default.html",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://straightaheaddeliverycorp.com/",
+  "kw": "",
+  "preview": "text \u00b7 4.0K \u00b7 2014-11-11 09:48 \u00b7 in https://straightaheaddeliverycorp.com/",
+  "extra": "host: straightaheaddeliverycorp.com \u00b7 dir: https://straightaheaddeliverycorp.com/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://straightaheaddeliverycorp.com/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "favicon.ico",
+  "date": "2014-09-03 17:19",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.7K",
+  "ftype": "other",
+  "host": "straightaheaddeliverycorp.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://straightaheaddeliverycorp.com/favicon.ico",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://straightaheaddeliverycorp.com/",
+  "kw": "",
+  "preview": "other \u00b7 2.7K \u00b7 2014-09-03 17:19 \u00b7 in https://straightaheaddeliverycorp.com/",
+  "extra": "host: straightaheaddeliverycorp.com \u00b7 dir: https://straightaheaddeliverycorp.com/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://straightaheaddeliverycorp.com/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "zork-history",
+  "date": "1992-10-05 23:49",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "23K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/zork-history",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 23K \u00b7 1992-10-05 23:49 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "INDEX",
+  "date": "1992-10-26 16:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "460",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/INDEX",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 460 \u00b7 1992-10-26 16:39 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "big.brother",
+  "date": "1992-04-21 12:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "62K",
+  "ftype": "other",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/big.brother",
+  "mime": "other/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "other \u00b7 62K \u00b7 1992-04-21 12:43 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "grace.hopper",
+  "date": "1992-04-21 12:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.1K",
+  "ftype": "other",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/grace.hopper",
+  "mime": "other/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "other \u00b7 4.1K \u00b7 1992-04-21 12:43 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "smilies.dic",
+  "date": "1992-04-21 12:45",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.1K",
+  "ftype": "other",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/smilies.dic",
+  "mime": "other/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "other \u00b7 3.1K \u00b7 1992-04-21 12:45 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "amnesty.txt",
+  "date": "1992-04-21 12:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "15K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/amnesty.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 15K \u00b7 1992-04-21 12:43 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "freedomof.info",
+  "date": "1992-08-25 10:28",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "18K",
+  "ftype": "other",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/freedomof.info",
+  "mime": "other/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "other \u00b7 18K \u00b7 1992-08-25 10:28 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ethernet-numbers.txt",
+  "date": "1992-04-21 12:43",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "12K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/misc/ethernet-numbers.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 12K \u00b7 1992-04-21 12:43 \u00b7 in https://www.ibiblio.org/pub/docs/misc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "mirror.ts",
+  "date": "2002-01-31 13:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "445",
+  "ftype": "other",
+  "host": "ftp.sunet.se",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/cnet/mirror.ts",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "other \u00b7 445 \u00b7 2002-01-31 13:00 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/cnet/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/cnet/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/cnet/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "README.COPYRIGHT",
+  "date": "2002-01-25 16:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.4K",
+  "ftype": "other",
+  "host": "ftp.sunet.se",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/README.COPYRIGHT",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "other \u00b7 2.4K \u00b7 2002-01-25 16:53 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "README",
+  "date": "2008-11-10 14:04",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.4K",
+  "ftype": "text",
+  "host": "ftp.sunet.se",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/library/hytelnet/README",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "text \u00b7 4.4K \u00b7 2008-11-10 14:04 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/library/hytelnet/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/library/hytelnet/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/library/hytelnet/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "simtel.html",
+  "date": "2001-03-02 19:49",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "756",
+  "ftype": "text",
+  "host": "ftp.sunet.se",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/simtel.html",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/",
+  "kw": "",
+  "preview": "text \u00b7 756 \u00b7 2001-03-02 19:49 \u00b7 in https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/",
+  "extra": "host: ftp.sunet.se \u00b7 dir: https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/simtelnet/"
+   ]
+  ],
+  "mined_at": "2026-12-02T02:56:41Z"
  }
 ]
