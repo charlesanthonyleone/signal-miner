@@ -98642,5 +98642,33 @@
    ]
   ],
   "mined_at": "2026-12-02T02:56:41Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "it-api.php",
+  "date": "2026-06-06 02:24",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "143K",
+  "ftype": "other",
+  "host": "hansima.ch",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://hansima.ch/it-api.php",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://hansima.ch/",
+  "kw": "",
+  "preview": "other \u00b7 143K \u00b7 2026-06-06 02:24 \u00b7 in https://hansima.ch/",
+  "extra": "host: hansima.ch \u00b7 dir: https://hansima.ch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://hansima.ch/"
+   ]
+  ],
+  "mined_at": "2026-12-03T02:39:57Z"
  }
 ]

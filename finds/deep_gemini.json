@@ -6598,5 +6598,29 @@
    ]
   ],
   "mined_at": "2026-12-02T02:58:17Z"
+ },
+ {
+  "source": "Geminispace",
+  "title": "Latest Microsoft Openwashing and 'Linux' Foundation PR Cruft",
+  "url": "https://portal.mozz.us/gemini/gemini.tuxmachines.org/n/2024/09/17/Latest_Microsoft_Openwashing_and_Linux_Foundation_PR_Cruft.gmi",
+  "gemini": "gemini://gemini.tuxmachines.org/n/2024/09/17/Latest_Microsoft_Openwashing_and_Linux_Foundation_PR_Cruft.gmi",
+  "date": "",
+  "dateLabel": "",
+  "count": 8122,
+  "countLabel": "chars read",
+  "kind": "text",
+  "thumb": "",
+  "host": "gemini.tuxmachines.org",
+  "preview": "Tux Machines\n\n# Latest Microsoft Openwashing and 'Linux' Foundation PR Cruft\n\nPosted by Roy Schestowitz on Sep 17, 2024,\nupdated Sep 22, 2024\n\n=>\t/n/2024/09/17/Free_Software_Directory_meeting_on_IRC_and_Promotion_of_the_Fak.gmi\tFree Software Directory Meeting on IRC and Promotion of the Fake 'FSF' in the EU\n=>\t/n/2024/09/17/Security_Leftovers.gmi\tSecurity Leftovers\n\n\n### Microsoft\n\n### Dev Class \u00e2\u0098\u009b  Redmonk: No clear link between moving from open source to a proprietary license, and increasing company value [Ed: Microsoft media operative Tim Anderson is amplifying Microsoft-funded 'analyst' (propaganda source); Microsoft moles really fancy pretending to talk for the very groups they're attacking]\n\n=>\thttps://devclass.com/2024/09/09/redmonk-no-clear-link-between-moving-from-open-source-to-a-proprietary-license-and-increasing-company-value/\t\u21ba Redmonk: No clear link between moving from open source to a proprietary license, and increasing company value\n=>\thttp://techrights.org/n/2024/09/13/RedMonk_September_the_Month_of_the_Mouth_of_Redmond_Still.shtml\t\u21ba propaganda source\n\n   \n### Linux Foundation\n\n### Linux Foundation's Site/Blog \u00e2\u0098\u009b  Linux Foundation Announces OpenSearch Software Fo",
+  "query": "gemini search \"patent\"",
+  "kw": "patent",
+  "extra": "capsule: gemini.tuxmachines.org \u00b7 read via Gemini protocol (port 1965)",
+  "links": [
+   [
+    "gemini:// link",
+    "gemini://gemini.tuxmachines.org/n/2024/09/17/Latest_Microsoft_Openwashing_and_Linux_Foundation_PR_Cruft.gmi"
+   ]
+  ],
+  "mined_at": "2026-12-03T02:41:33Z"
  }
 ]

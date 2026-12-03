@@ -11118,5 +11118,37 @@
   "query": "CC-MAIN-2026-39 url=*.md/* page=0",
   "extra": "mime text/html \u00b7 status 200 \u00b7 host 009.md",
   "mined_at": "2026-12-02T02:50:25Z"
+ },
+ {
+  "source": "Common Crawl",
+  "title": "www.aamu.edu/about/inside-aamu/news/saic-scholarship.html",
+  "date": "2026-09-05",
+  "dateLabel": "captured",
+  "count": 30555,
+  "countLabel": "bytes (warc)",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "text/html",
+  "preview": "(open source link for live text \u2014 pre-mined metadata only)",
+  "url": "https://www.aamu.edu/about/inside-aamu/news/saic-scholarship.html",
+  "query": "CC-MAIN-2026-39 url=*.edu/* page=2",
+  "extra": "mime text/html \u00b7 status 200 \u00b7 host www.aamu.edu",
+  "mined_at": "2026-12-03T02:30:56Z"
+ },
+ {
+  "source": "Common Crawl",
+  "title": "www.aamu.edu/about/inside-aamu/news/rayford-reflects-on-his-journey-from-aamu-to-the-stage.html",
+  "date": "2026-09-05",
+  "dateLabel": "captured",
+  "count": 32476,
+  "countLabel": "bytes (warc)",
+  "kind": "meta",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "text/html",
+  "preview": "(open source link for live text \u2014 pre-mined metadata only)",
+  "url": "https://www.aamu.edu/about/inside-aamu/news/rayford-reflects-on-his-journey-from-aamu-to-the-stage.html",
+  "query": "CC-MAIN-2026-39 url=*.edu/* page=2",
+  "extra": "mime text/html \u00b7 status 200 \u00b7 host www.aamu.edu",
+  "mined_at": "2026-12-03T02:30:56Z"
  }
 ]
