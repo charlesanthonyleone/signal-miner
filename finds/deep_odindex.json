@@ -99538,5 +99538,957 @@
    ]
   ],
   "mined_at": "2026-12-04T04:33:11Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "inspection.zip",
+  "date": "2024-12-21 01:37",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "182M",
+  "ftype": "other",
+  "host": "v1.carchecksonline.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://v1.carchecksonline.com/inspection.zip",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://v1.carchecksonline.com/",
+  "kw": "",
+  "preview": "other \u00b7 182M \u00b7 2024-12-21 01:37 \u00b7 in https://v1.carchecksonline.com/",
+  "extra": "host: v1.carchecksonline.com \u00b7 dir: https://v1.carchecksonline.com/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://v1.carchecksonline.com/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "00TUBES",
+  "date": "1998-07-23 21:49",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.8K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/sci/electrical/tubes/00TUBES",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/sci/",
+  "kw": "",
+  "preview": "text \u00b7 1.8K \u00b7 1998-07-23 21:49 \u00b7 in https://ftp.funet.fi/pub/sci/electrical/tubes/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/sci/electrical/tubes/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/sci/electrical/tubes/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "00README",
+  "date": "1997-12-19 09:14",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.5K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/sci/electrical/tesla/00README",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/sci/",
+  "kw": "",
+  "preview": "text \u00b7 4.5K \u00b7 1997-12-19 09:14 \u00b7 in https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/sci/electrical/tesla/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "00PICTURES",
+  "date": "1996-07-02 06:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.5K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/sci/electrical/tesla/00PICTURES",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/sci/",
+  "kw": "",
+  "preview": "text \u00b7 1.5K \u00b7 1996-07-02 06:00 \u00b7 in https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/sci/electrical/tesla/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "00LINKS",
+  "date": "1999-05-16 22:51",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "192",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/sci/electrical/tesla/00LINKS",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/sci/",
+  "kw": "",
+  "preview": "text \u00b7 192 \u00b7 1999-05-16 22:51 \u00b7 in https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/sci/electrical/tesla/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/sci/electrical/tesla/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1542.txt",
+  "date": "1993-10-25 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "52K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1542.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 52K \u00b7 1993-10-25 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1555.txt",
+  "date": "1993-12-21 19:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "9.1K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1555.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 9.1K \u00b7 1993-12-21 19:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc794.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.8K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc794.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 5.8K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1358.txt",
+  "date": "1992-08-06 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "11K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1358.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 11K \u00b7 1992-08-06 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1447.txt",
+  "date": "1993-05-01 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "79K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1447.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 79K \u00b7 1993-05-01 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "fyi27.txt",
+  "date": "1994-11-11 00:03",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "33K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/fyi27.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 33K \u00b7 1994-11-11 00:03 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1531.txt",
+  "date": "1993-10-05 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "94K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1531.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 94K \u00b7 1993-10-05 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc928.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "59K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc928.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 59K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1458.txt",
+  "date": "1993-05-26 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "47K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1458.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 47K \u00b7 1993-05-26 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1237.ps",
+  "date": "1991-12-09 19:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "157K",
+  "ftype": "other",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1237.ps",
+  "mime": "other/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "other \u00b7 157K \u00b7 1991-12-09 19:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1219.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "29K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1219.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 29K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1281.txt",
+  "date": "1991-11-27 19:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "22K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1281.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 22K \u00b7 1991-11-27 19:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc660.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.9K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc660.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 4.9K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1224.txt",
+  "date": "1991-05-09 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "52K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1224.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 52K \u00b7 1991-05-09 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc924.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "47K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc924.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 47K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1062.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "191K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1062.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 191K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1065.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "37K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1065.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 37K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1408.txt",
+  "date": "1993-01-25 19:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "14K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1408.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 14K \u00b7 1993-01-25 19:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc802.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "58K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc802.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 58K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1441.txt",
+  "date": "1993-05-01 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "25K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1441.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 25K \u00b7 1993-05-01 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc869.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "92K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc869.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 92K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc764.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "39K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc764.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 39K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1356.txt",
+  "date": "1992-08-06 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "31K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1356.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 31K \u00b7 1992-08-06 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1442.txt",
+  "date": "1993-05-01 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "94K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1442.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 94K \u00b7 1993-05-01 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1145.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "11K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1145.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 11K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1070.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "36K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1070.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 36K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1039.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.9K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1039.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 5.9K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc997.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "119K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc997.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 119K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "rfc1221.txt",
+  "date": "1991-04-20 20:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "149K",
+  "ftype": "text",
+  "host": "www.ibiblio.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.ibiblio.org/pub/docs/rfc/rfc1221.txt",
+  "mime": "text/*",
+  "query": "random descent from https://www.ibiblio.org/pub/docs/",
+  "kw": "",
+  "preview": "text \u00b7 149K \u00b7 1991-04-20 20:00 \u00b7 in https://www.ibiblio.org/pub/docs/rfc/",
+  "extra": "host: www.ibiblio.org \u00b7 dir: https://www.ibiblio.org/pub/docs/rfc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.ibiblio.org/pub/docs/rfc/"
+   ]
+  ],
+  "mined_at": "2026-12-04T15:09:38Z"
  }
 ]

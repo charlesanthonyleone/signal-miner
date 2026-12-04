@@ -10278,5 +10278,25 @@
   "inventor": "Jesse C Welch",
   "module": "abandoned",
   "mined_at": "2026-12-03T02:41:41Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Amusement slide",
+  "date": "1955-03-29",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US2705144A/en",
+  "query": "google patents q=\"amusement device\" cpc=A63G before 1960",
+  "extra": "patent US2705144A \u00b7 inventor Herbert N Ridgway",
+  "patent_number": "US2705144A",
+  "inventor": "Herbert N Ridgway",
+  "module": "abandoned",
+  "mined_at": "2026-12-04T15:11:48Z"
  }
 ]

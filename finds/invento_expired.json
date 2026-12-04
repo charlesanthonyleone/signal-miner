@@ -10358,5 +10358,25 @@
   "inventor": "Shu Lien Liu",
   "module": "expired",
   "mined_at": "2026-12-01T05:58:39Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Toy figure having movable limb members",
+  "date": "1981-06-23",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US4274224A/en",
+  "query": "google patents q=\"toy\" cpc=A63H before 1980",
+  "extra": "patent US4274224A \u00b7 inventor William A. G. Pugh",
+  "patent_number": "US4274224A",
+  "inventor": "William A. G. Pugh",
+  "module": "expired",
+  "mined_at": "2026-12-04T15:11:47Z"
  }
 ]

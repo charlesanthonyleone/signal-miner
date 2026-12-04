@@ -8578,5 +8578,25 @@
   "inventor": "Josef Opfermann Adol Christian",
   "module": "formulas",
   "mined_at": "2026-12-01T05:58:40Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Antiobestic agent containing procyanidin as the active ingredient",
+  "date": "2001-09-25",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US6294190B1/en",
+  "query": "google patents q=\"beverage\" cpc=A23L2 before 2000",
+  "extra": "patent US6294190B1 \u00b7 inventor Koichi Nakahara",
+  "patent_number": "US6294190B1",
+  "inventor": "Koichi Nakahara",
+  "module": "formulas",
+  "mined_at": "2026-12-04T15:11:51Z"
  }
 ]

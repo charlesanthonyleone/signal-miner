@@ -1902,5 +1902,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-12-04T04:31:04Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 2600:9000:3169::/48",
+  "date": "2026-12-04",
+  "dateLabel": "sampled",
+  "count": 0,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "6 km \u00b7 hadal",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"2600:9000:3169::/48\",\n  \"origin\": \"16509\",\n  \"time\": \"2023-03-22T08:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"2600:9000:3169::/48\",\n  \"origin\": \"16509\",\n  \"time\": \"2026-12-04T08:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 293,\n   \"total_ris_peers\": 312\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 16509,\n   \"route_objects\": [\n    \"RADB\"\n   ]\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/2600:9000:3169::/48",
+  "query": "RIPEstat routing-status 2600:9000:3169::/48",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-12-04T15:05:51Z"
  }
 ]

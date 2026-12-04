@@ -2038,5 +2038,25 @@
   "inventor": "Anantha Pradeep",
   "module": "mindctl",
   "mined_at": "2026-11-28T17:55:49Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " A closed-loop multimodal neural stimulation system and method based on time &hellip;",
+  "date": "2025-01-21",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CN118415649B/en",
+  "query": "google patents q=\"brain wave\" cpc=A61N1/36 before 2000",
+  "extra": "patent CN118415649B \u00b7 inventor \u738b\u6587\u601d",
+  "patent_number": "CN118415649B",
+  "inventor": "\u738b\u6587\u601d",
+  "module": "mindctl",
+  "mined_at": "2026-12-04T15:12:03Z"
  }
 ]
