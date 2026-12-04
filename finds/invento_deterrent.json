@@ -1838,5 +1838,25 @@
   "inventor": "\ubc15\uc900\uc120",
   "module": "deterrent",
   "mined_at": "2026-11-27T23:36:37Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Apparatus and method for high speed nuclear event detection using logic element",
+  "date": "2018-11-06",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/KR101915853B1/en",
+  "query": "google patents q=\"nuclear explosion\" cpc=G21J before 1980",
+  "extra": "patent KR101915853B1 \u00b7 inventor \uc774\ub0a8\ud638",
+  "patent_number": "KR101915853B1",
+  "inventor": "\uc774\ub0a8\ud638",
+  "module": "deterrent",
+  "mined_at": "2026-12-04T04:35:12Z"
  }
 ]
