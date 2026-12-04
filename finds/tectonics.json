@@ -1919,5 +1919,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-12-04T15:05:51Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 206.15.91.0/24",
+  "date": "2026-12-04",
+  "dateLabel": "sampled",
+  "count": 322,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "3 km \u00b7 abyssal",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"206.15.91.0/24\",\n  \"origin\": \"4323\",\n  \"time\": \"2004-04-08T00:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"206.15.91.0/24\",\n  \"origin\": \"3356\",\n  \"time\": \"2026-12-04T16:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 322,\n   \"total_ris_peers\": 322\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 3356,\n   \"route_objects\": []\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/206.15.91.0/24",
+  "query": "RIPEstat routing-status 206.15.91.0/24",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-12-04T22:36:59Z"
  }
 ]

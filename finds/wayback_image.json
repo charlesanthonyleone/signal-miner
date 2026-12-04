@@ -9248,5 +9248,109 @@
    ]
   ],
   "mined_at": "2026-12-02T02:55:55Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "bg30new.jpg",
+  "date": "2019-07-30",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "8 KB",
+  "ftype": "image/jpeg",
+  "host": "www.angelfire.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20190730233710im_/http://www.angelfire.com/fl/104fingers/images/bg30new.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20190730233710im_/http://www.angelfire.com/fl/104fingers/images/bg30new.jpg",
+  "url": "https://web.archive.org/web/20190730233710/http://www.angelfire.com/fl/104fingers/images/bg30new.jpg",
+  "query": "CDX angelfire.com/fl/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 9187 bytes \u00b7 originally at http://www.angelfire.com/fl/104fingers/images/bg30new.jpg",
+  "extra": "original host: www.angelfire.com (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://www.angelfire.com/fl/104fingers/images/bg30new.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:15Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "driggert6.jpg",
+  "date": "2019-08-02",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "6 KB",
+  "ftype": "image/jpeg",
+  "host": "www.angelfire.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20190802060859im_/http://www.angelfire.com/fl/1970gto/images/driggert6.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20190802060859im_/http://www.angelfire.com/fl/1970gto/images/driggert6.jpg",
+  "url": "https://web.archive.org/web/20190802060859/http://www.angelfire.com/fl/1970gto/images/driggert6.jpg",
+  "query": "CDX angelfire.com/fl/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 7034 bytes \u00b7 originally at http://www.angelfire.com/fl/1970gto/images/driggert6.jpg",
+  "extra": "original host: www.angelfire.com (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://www.angelfire.com/fl/1970gto/images/driggert6.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:15Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "synbutc.gif",
+  "date": "2019-07-30",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "12 KB",
+  "ftype": "image/gif",
+  "host": "www.angelfire.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20190730233703im_/http://www.angelfire.com/fl/104fingers/images/synbutc.gif",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20190730233703im_/http://www.angelfire.com/fl/104fingers/images/synbutc.gif",
+  "url": "https://web.archive.org/web/20190730233703/http://www.angelfire.com/fl/104fingers/images/synbutc.gif",
+  "query": "CDX angelfire.com/fl/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/gif \u00b7 13084 bytes \u00b7 originally at http://www.angelfire.com/fl/104fingers/images/synbutc.gif",
+  "extra": "original host: www.angelfire.com (offline) \u00b7 image/gif",
+  "links": [
+   [
+    "original URL",
+    "http://www.angelfire.com/fl/104fingers/images/synbutc.gif"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:15Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "ball.gif",
+  "date": "2019-07-30",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "14 KB",
+  "ftype": "image/gif",
+  "host": "www.angelfire.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20190730233711im_/http://www.angelfire.com/fl/104fingers/images/ball.gif",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20190730233711im_/http://www.angelfire.com/fl/104fingers/images/ball.gif",
+  "url": "https://web.archive.org/web/20190730233711/http://www.angelfire.com/fl/104fingers/images/ball.gif",
+  "query": "CDX angelfire.com/fl/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/gif \u00b7 15279 bytes \u00b7 originally at http://www.angelfire.com/fl/104fingers/images/ball.gif",
+  "extra": "original host: www.angelfire.com (offline) \u00b7 image/gif",
+  "links": [
+   [
+    "original URL",
+    "http://www.angelfire.com/fl/104fingers/images/ball.gif"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:15Z"
  }
 ]

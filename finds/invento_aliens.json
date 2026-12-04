@@ -1658,5 +1658,25 @@
   "inventor": "",
   "module": "aliens",
   "mined_at": "2026-12-03T02:41:58Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " A flying saucer",
+  "date": "2015-01-21",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/EP2502826B1/en",
+  "query": "google patents q=\"flying saucer\" cpc=B64C39/06 before 1940",
+  "extra": "patent EP2502826B1 \u00b7 inventor Mauro Madonia",
+  "patent_number": "EP2502826B1",
+  "inventor": "Mauro Madonia",
+  "module": "aliens",
+  "mined_at": "2026-12-04T22:55:47Z"
  }
 ]

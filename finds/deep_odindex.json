@@ -100490,5 +100490,117 @@
    ]
   ],
   "mined_at": "2026-12-04T15:09:38Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "test.html",
+  "date": "2025-11-17 11:52",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4",
+  "ftype": "text",
+  "host": "data.tomheine.net",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://data.tomheine.net/test.html",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://data.tomheine.net/",
+  "kw": "",
+  "preview": "text \u00b7 4 \u00b7 2025-11-17 11:52 \u00b7 in https://data.tomheine.net/",
+  "extra": "host: data.tomheine.net \u00b7 dir: https://data.tomheine.net/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://data.tomheine.net/"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:56Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "presentasjon v2.pptx",
+  "date": "2026-11-18 18:17",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "19M",
+  "ftype": "other",
+  "host": "data.tomheine.net",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://data.tomheine.net/presentasjon%20v2.pptx",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://data.tomheine.net/",
+  "kw": "",
+  "preview": "other \u00b7 19M \u00b7 2026-11-18 18:17 \u00b7 in https://data.tomheine.net/",
+  "extra": "host: data.tomheine.net \u00b7 dir: https://data.tomheine.net/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://data.tomheine.net/"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:56Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "foredrag.pptx",
+  "date": "2025-11-17 11:55",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "27M",
+  "ftype": "other",
+  "host": "data.tomheine.net",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://data.tomheine.net/foredrag.pptx",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://data.tomheine.net/",
+  "kw": "",
+  "preview": "other \u00b7 27M \u00b7 2025-11-17 11:55 \u00b7 in https://data.tomheine.net/",
+  "extra": "host: data.tomheine.net \u00b7 dir: https://data.tomheine.net/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://data.tomheine.net/"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:56Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "foredrag.pdf",
+  "date": "2025-11-17 11:56",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.1M",
+  "ftype": "text",
+  "host": "data.tomheine.net",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://data.tomheine.net/foredrag.pdf",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://data.tomheine.net/",
+  "kw": "",
+  "preview": "text \u00b7 3.1M \u00b7 2025-11-17 11:56 \u00b7 in https://data.tomheine.net/",
+  "extra": "host: data.tomheine.net \u00b7 dir: https://data.tomheine.net/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://data.tomheine.net/"
+   ]
+  ],
+  "mined_at": "2026-12-04T22:38:56Z"
  }
 ]
