@@ -10458,5 +10458,25 @@
   "inventor": "Thcodore J Smulski",
   "module": "expired",
   "mined_at": "2026-12-05T08:12:28Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Novelty post card",
+  "date": "1976-10-19",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US3986283A/en",
+  "query": "google patents q=\"novelty\" before 1980",
+  "extra": "patent US3986283A \u00b7 inventor Pedro R. Pelaez",
+  "patent_number": "US3986283A",
+  "inventor": "Pedro R. Pelaez",
+  "module": "expired",
+  "mined_at": "2026-12-05T18:15:29Z"
  }
 ]

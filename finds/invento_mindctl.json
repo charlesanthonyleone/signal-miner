@@ -2218,5 +2218,25 @@
   "inventor": "",
   "module": "mindctl",
   "mined_at": "2026-12-05T08:12:44Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Ai-driven fractal wave language for multi-modal communication, secure neural &hellip;",
+  "date": "2026-08-27",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/WO2026176224A2/en",
+  "query": "google patents q=\"thought transmission\" before 1960",
+  "extra": "patent WO2026176224A2 \u00b7 inventor Mehdi ZADEHNOUR",
+  "patent_number": "WO2026176224A2",
+  "inventor": "Mehdi ZADEHNOUR",
+  "module": "mindctl",
+  "mined_at": "2026-12-05T18:15:44Z"
  }
 ]
