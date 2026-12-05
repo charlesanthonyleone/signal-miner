@@ -14890,5 +14890,39 @@
   "bucket": "grimoire",
   "extra": "bucket: grimoire \u00b7 original: https://hermetic.com/_export/raw/aethyrs/index \u00b7 host: www.hermetic.com",
   "mined_at": "2026-12-04T22:35:57Z"
+ },
+ {
+  "source": "Common Crawl text/plain",
+  "title": "www.textfiles.com/computers/aids.txt",
+  "date": "2026-09-14",
+  "dateLabel": "captured",
+  "count": 1493,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "text/plain",
+  "preview": "\r\nMARCH 1990\r\nAIDS TROJAN MARCHES ON\r\n\r\nLONDON - It has been almost three\r\nmonths since infected Aids Information\r\ndisks started landing on user's desks.\r\nDespite the high level of publicity,\r\nusers continue to ignore the warnings\r\ninstall the disk and allowing the Trojan\r\nto continue causing damage.\r\n\r\nUK-based detective Barry Donovan predicts\r\nthere will be users who will install the\r\ndisk and then forget about it until it\r\ntriggers after 90 or so reboots.  For \r\nsome users, those 90 reboots are now\r\nup.\r\n\r\nA representative from Michelin Tyres\r\nin Nigeria contacted PC Business World,\r\nUK, to request a Clearaid disk because the\r\nvirus had just triggerd on his home PC.  He\r\nsaid a significantly large number of disks\r\nare in circulation in West Africa.\r\n\r\nThe US arm of Save the Children Fund offices\r\nin Ethiopia also became a victim of the\r\nblackmail attempt having PC's \"wiped out\r\nby the Trojan\".  Other US-based charities\r\nwith offices in the African continent have\r\nreported similar attacks, despite local \r\nmedia coverage and warning issued by \r\ncharities, local police forces, and wide area \r\nnetworks like Usenet.\r\n\r\nJoseph Popp, whom FBI agents arrested in \r\nconnection with the mailing, is still being\r\nheld in an Ohio prison awaiting extradition\r\nproceedings.  He has made a second court\r\nappearance to appeal against his continued\r\ndetention in order to be medically examined.\r\nThe court, however, ruled such assessments\r\nshould be conducted in prison.  According to\r\nScotland Y",
+  "url": "http://www.textfiles.com/computers/aids.txt",
+  "query": "Common Crawl url=www.textfiles.com/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": null,
+  "extra": "bucket: unsorted \u00b7 original: http://www.textfiles.com/computers/aids.txt \u00b7 host: www.textfiles.com",
+  "mined_at": "2026-12-05T07:59:34Z"
+ },
+ {
+  "source": "Common Crawl text/plain",
+  "title": "www.textfiles.com/computers/handles.txt",
+  "date": "2026-09-09",
+  "dateLabel": "captured",
+  "count": 14606,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "text/plain",
+  "preview": "From --\r\n\r\nF I D O  N E W S --         |        Vol. 9 No. 9 (2 March 1992)\r\n  The newsletter of the     |\r\n  FidoNet BBS community     |        Published by:\r\n          _                 |\r\n         /  \\               |       \"FidoNews\" BBS\r\n        /|oo \\              |          (415)-863-2739\r\n       (_|  /_)             |          FidoNet 1:1/1\r\n        _`@/_ \\    _        |          Internet: \r\n       |     | \\   \\\\       |           fidonews@fidonews.fidonet.org\r\n       | (*) |  \\   ))      |\r\n       |__U__| /  \\//       |        Editors:\r\n        _//|| _\\   /        |          Tom Jennings\r\n       (_/(_|(____/         |          Tim Pozar\r\n             (jm)           |\r\n----------------------------+---------------------------------------\r\n--------------------------------------------------------------------\r\n\r\n\r\n\r\nThe Joy of Handles\r\nMahatma Kane Jeeves\r\n101/138.8\r\nDavid Lescohier\r\n101/138.0\r\n\r\n\r\n\r\n\r\n                     THE JOY OF HANDLES\r\n                     ------------------\r\n                             or:\r\n        EVERYTHING YOU ALWAYS WANTED TO KNOW ABOUT ME\r\n                 (but have no right to ask)\r\n                 --------------------------\r\n\r\n\r\n                        *  *  *  *  *\r\n\r\n\r\nWe should never so entirely avoid danger as to appear\r\nirresolute and cowardly.  But, at the same time, we should\r\navoid unnecessarily exposing ourselves to danger, than\r\nwhich nothing can be more foolish.  [Cicero]\r\n\r\n\r\n                        *  *  *  *  *\r\n\r\n\r\n\r\nDo you",
+  "url": "http://www.textfiles.com/computers/handles.txt",
+  "query": "Common Crawl url=textfiles.com/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": null,
+  "extra": "bucket: unsorted \u00b7 original: http://www.textfiles.com/computers/handles.txt \u00b7 host: textfiles.com",
+  "mined_at": "2026-12-05T07:59:34Z"
  }
 ]

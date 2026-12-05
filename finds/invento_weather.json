@@ -4978,5 +4978,25 @@
   "inventor": "\u041c.\u041f. \u0412\u043b\u0430\u0441\u044e\u043a",
   "module": "weather",
   "mined_at": "2026-12-04T15:12:04Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Multi-functional hail prevention net frame",
+  "date": "2014-04-30",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CN103749219A/en",
+  "query": "google patents q=\"hail cannon\" before 1960",
+  "extra": "patent CN103749219A \u00b7 inventor \u738b\u7cbe\u745e",
+  "patent_number": "CN103749219A",
+  "inventor": "\u738b\u7cbe\u745e",
+  "module": "weather",
+  "mined_at": "2026-12-05T08:12:47Z"
  }
 ]

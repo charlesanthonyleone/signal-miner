@@ -16889,5 +16889,43 @@
   "extra": "agency-published traffic cam \u00b7 (C526) I-125: SB JNO Blossom Ln - T \u00b7 HLS: n/a \u00b7 no auth \u00b7 not scanned by us",
   "module": "cameras",
   "mined_at": "2026-12-04T22:36:30Z"
+ },
+ {
+  "source": "Caltrans public CCTV",
+  "title": "(C349) SR-163: Friars N/E_T",
+  "date": "2024-04-11",
+  "dateLabel": "frame",
+  "count": null,
+  "countLabel": "",
+  "kind": "cam",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "image/jpeg",
+  "thumb": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c349sr163friarsnet/c349sr163friarsnet.jpg",
+  "src": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c349sr163friarsnet/c349sr163friarsnet.jpg",
+  "url": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c349sr163friarsnet/c349sr163friarsnet.jpg",
+  "preview": "still \u00b7 image/jpeg\nSR-163 \u00b7 San Diego, CA\npublic highway CCTV (agency-published)",
+  "query": "Caltrans open JSON d11",
+  "extra": "agency-published traffic cam \u00b7 (C349) SR-163: Friars N/E_T \u00b7 HLS: https://wzmedia.dot.ca.gov/D11/C349_NB_163_at_North_Side_of_Friars_Rd_B.stream/p \u00b7 no auth \u00b7 not scanned by us",
+  "module": "cameras",
+  "mined_at": "2026-12-05T08:01:13Z"
+ },
+ {
+  "source": "Caltrans public CCTV",
+  "title": "(C226) NB 67: Scripps Poway Bottom",
+  "date": "2023-10-30",
+  "dateLabel": "frame",
+  "count": null,
+  "countLabel": "",
+  "kind": "cam",
+  "depth": "6 km \u00b7 hadal",
+  "mime": "image/jpeg",
+  "thumb": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c226nb67scrippspowaybottom/c226nb67scrippspowaybottom.jpg",
+  "src": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c226nb67scrippspowaybottom/c226nb67scrippspowaybottom.jpg",
+  "url": "https://cwwp2.dot.ca.gov/data/d11/cctv/image/c226nb67scrippspowaybottom/c226nb67scrippspowaybottom.jpg",
+  "preview": "still \u00b7 image/jpeg\nSR-67 \u00b7 San Diego, CA\npublic highway CCTV (agency-published)",
+  "query": "Caltrans open JSON d11",
+  "extra": "agency-published traffic cam \u00b7 (C226) NB 67: Scripps Poway Bottom \u00b7 HLS: https://wzmedia.dot.ca.gov/D11/C226_NB_67_Scripps_Poway_Parkway_Bottom.stream/pl \u00b7 no auth \u00b7 not scanned by us",
+  "module": "cameras",
+  "mined_at": "2026-12-05T08:01:13Z"
  }
 ]

@@ -9352,5 +9352,213 @@
    ]
   ],
   "mined_at": "2026-12-04T22:38:15Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "cat.gif",
+  "date": "2001-08-14",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "14 KB",
+  "ftype": "image/gif",
+  "host": "angelfire.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20010814154159im_/http://angelfire.com:80/journal/51200/images/cat.gif",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20010814154159im_/http://angelfire.com:80/journal/51200/images/cat.gif",
+  "url": "https://web.archive.org/web/20010814154159/http://angelfire.com:80/journal/51200/images/cat.gif",
+  "query": "CDX angelfire.com/journal/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/gif \u00b7 14943 bytes \u00b7 originally at http://angelfire.com:80/journal/51200/images/cat.gif",
+  "extra": "original host: angelfire.com:80 (offline) \u00b7 image/gif",
+  "links": [
+   [
+    "original URL",
+    "http://angelfire.com:80/journal/51200/images/cat.gif"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "mtdd.jpg",
+  "date": "2001-08-16",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "42 KB",
+  "ftype": "image/jpeg",
+  "host": "angelfire.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20010816023238im_/http://angelfire.com:80/journal/4800/images/mtdd.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20010816023238im_/http://angelfire.com:80/journal/4800/images/mtdd.jpg",
+  "url": "https://web.archive.org/web/20010816023238/http://angelfire.com:80/journal/4800/images/mtdd.jpg",
+  "query": "CDX angelfire.com/journal/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 43173 bytes \u00b7 originally at http://angelfire.com:80/journal/4800/images/mtdd.jpg",
+  "extra": "original host: angelfire.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://angelfire.com:80/journal/4800/images/mtdd.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "Page4.jpg",
+  "date": "2019-08-06",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "71 KB",
+  "ftype": "image/jpeg",
+  "host": "www.angelfire.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20190806204408im_/http://www.angelfire.com/journal/21nickels/images/Page4.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20190806204408im_/http://www.angelfire.com/journal/21nickels/images/Page4.jpg",
+  "url": "https://web.archive.org/web/20190806204408/http://www.angelfire.com/journal/21nickels/images/Page4.jpg",
+  "query": "CDX angelfire.com/journal/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 73679 bytes \u00b7 originally at http://www.angelfire.com/journal/21nickels/images/Page4.jpg",
+  "extra": "original host: www.angelfire.com (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://www.angelfire.com/journal/21nickels/images/Page4.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "drew.jpg",
+  "date": "2001-08-16",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "27 KB",
+  "ftype": "image/jpeg",
+  "host": "angelfire.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20010816021956im_/http://angelfire.com:80/journal/42800/images/drew.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20010816021956im_/http://angelfire.com:80/journal/42800/images/drew.jpg",
+  "url": "https://web.archive.org/web/20010816021956/http://angelfire.com:80/journal/42800/images/drew.jpg",
+  "query": "CDX angelfire.com/journal/* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 28198 bytes \u00b7 originally at http://angelfire.com:80/journal/42800/images/drew.jpg",
+  "extra": "original host: angelfire.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://angelfire.com:80/journal/42800/images/drew.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "13864670.gif",
+  "date": "2005-10-24",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "6 KB",
+  "ftype": "image/gif",
+  "host": "www.members.tripod.com",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20051024070603im_/http://www.members.tripod.com/m.s.mac/13864670.gif",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20051024070603im_/http://www.members.tripod.com/m.s.mac/13864670.gif",
+  "url": "https://web.archive.org/web/20051024070603/http://www.members.tripod.com/m.s.mac/13864670.gif",
+  "query": "CDX members.tripod.com/m* mimetype image/(gif|jpeg|png)",
+  "preview": "image/gif \u00b7 6582 bytes \u00b7 originally at http://www.members.tripod.com/m.s.mac/13864670.gif",
+  "extra": "original host: www.members.tripod.com (offline) \u00b7 image/gif",
+  "links": [
+   [
+    "original URL",
+    "http://www.members.tripod.com/m.s.mac/13864670.gif"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "Memory.jpg",
+  "date": "2003-03-16",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "17 KB",
+  "ftype": "image/jpeg",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20030316045943im_/http://members.tripod.com:80/m-saiedi/Pictures/Memory.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20030316045943im_/http://members.tripod.com:80/m-saiedi/Pictures/Memory.jpg",
+  "url": "https://web.archive.org/web/20030316045943/http://members.tripod.com:80/m-saiedi/Pictures/Memory.jpg",
+  "query": "CDX members.tripod.com/m* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 17866 bytes \u00b7 originally at http://members.tripod.com:80/m-saiedi/Pictures/Memory.jpg",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/m-saiedi/Pictures/Memory.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "da.jpg",
+  "date": "2001-06-11",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "114 KB",
+  "ftype": "image/jpeg",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20010611122009im_/http://members.tripod.com:80/m-pupupu/da.jpg",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20010611122009im_/http://members.tripod.com:80/m-pupupu/da.jpg",
+  "url": "https://web.archive.org/web/20010611122009/http://members.tripod.com:80/m-pupupu/da.jpg",
+  "query": "CDX members.tripod.com/m* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 117194 bytes \u00b7 originally at http://members.tripod.com:80/m-pupupu/da.jpg",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/m-pupupu/da.jpg"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "117_whole.JPG",
+  "date": "2002-02-22",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "22 KB",
+  "ftype": "image/jpeg",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "https://web.archive.org/web/20020222181410im_/http://members.tripod.com:80/m.shibata/images/117/117_whole.JPG",
+  "kind": "img",
+  "src": "https://web.archive.org/web/20020222181410im_/http://members.tripod.com:80/m.shibata/images/117/117_whole.JPG",
+  "url": "https://web.archive.org/web/20020222181410/http://members.tripod.com:80/m.shibata/images/117/117_whole.JPG",
+  "query": "CDX members.tripod.com/m* mimetype image/(gif|jpeg|png)",
+  "preview": "image/jpeg \u00b7 23485 bytes \u00b7 originally at http://members.tripod.com:80/m.shibata/images/117/117_whole.JPG",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 image/jpeg",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/m.shibata/images/117/117_whole.JPG"
+   ]
+  ],
+  "mined_at": "2026-12-05T08:04:14Z"
  }
 ]
