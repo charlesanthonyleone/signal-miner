@@ -10738,5 +10738,25 @@
   "inventor": "James L. Bridgeman",
   "module": "abandoned",
   "mined_at": "2026-12-06T00:36:39Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Garment apparatus for delivering or receiving electric impulses",
+  "date": "1986-04-08",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US4580572A/en",
+  "query": "google patents q=\"garment\" cpc=A41D before 2000",
+  "extra": "patent US4580572A \u00b7 inventor Herman Granek",
+  "patent_number": "US4580572A",
+  "inventor": "Herman Granek",
+  "module": "abandoned",
+  "mined_at": "2026-12-06T07:51:32Z"
  }
 ]

@@ -14992,5 +14992,39 @@
   "bucket": "folkmagic",
   "extra": "bucket: folkmagic \u00b7 original: http://keelynet.com:80/humor/adam.txt \u00b7 host: www.keelynet.com",
   "mined_at": "2026-12-06T00:16:08Z"
+ },
+ {
+  "source": "Wayback CDX text/plain",
+  "title": "keelynet.com:80/energy/reynold3.txt",
+  "date": "1998-04-16",
+  "dateLabel": "captured",
+  "count": 10401,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "text/plain",
+  "preview": "______________________________________________________________________________\r\n|  File Name      : REYNOLD3.ASC     |  Online Date     :  01/02/95          |\r\n|  Contributed by : Glenda Stocks    |  Dir Category    :  ENERGY            |\r\n|  From           : KeelyNet BBS     |  DataLine        :  (214) 324-3501    |\r\n|           KeelyNet * PO BOX 870716 * Mesquite, Texas * USA * 75187         |\r\n|        A FREE Alternative Sciences BBS sponsored by Vanguard Sciences      |\r\n|----------------------------------------------------------------------------|\r\nThe EXCELLENT Reynolds files are listed on KeelyNet as:\r\n\r\n        REYNOLDS1.ASC  -  Aether as a crystalline dilatant matrix to help\r\n                          explain matter, energy, space, time and PSI pheomena\r\n        REYNOLDS2.ASC  -  the dilatant medium hypothesis as a bridge between\r\n                          classical and modern physics\r\n        REYNOLDS3.ASC  -  envisions dynamic systems of negative dislocations\r\n                          (holes) through which matter and energy manifest and\r\n                          moves with tie-ins to explain UFOs\r\n\r\n        REYNOLDS.ZIP   -  All of the above files as bundled together\r\n\r\nAlso, you should download BUBBLE1.ZIP as explaining matter as a bubble in the\r\naether density.\r\n------------------------------------------------------------------------------\r\n\r\n                   UFOs, Osborne Reynolds, and the One Wind:\r\n\r\n                          A New Look at an Old Theory\r\n\r",
+  "url": "https://web.archive.org/web/19980416072816/http://keelynet.com:80/energy/reynold3.txt",
+  "query": "Wayback CDX url=www.keelynet.com/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": null,
+  "extra": "bucket: unsorted \u00b7 original: http://keelynet.com:80/energy/reynold3.txt \u00b7 host: www.keelynet.com",
+  "mined_at": "2026-12-06T07:45:58Z"
+ },
+ {
+  "source": "Wayback CDX text/plain",
+  "title": "www.phrack.org:80/archives/16/P16-11",
+  "date": "2007-03-18",
+  "dateLabel": "captured",
+  "count": 1700,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "6 km \u00b7 hadal",
+  "mime": "text/plain",
+  "preview": "\n\t\t      #### PHRACK PRESENTS ISSUE 16 ####\n\t\t   ^*^*^*^Phrack World News, Part 4^*^*^*^\n\t\t\t   **** File 11 of 12 ****\n\n\nShadow Hawk Busted Again\n========================\n\n\tAs many of you know, Shadow Hawk (a/k/a Shadow Hawk 1) had his home\nsearched by agents of the FBI, Secret Service, and the Defense Criminal\nInvestigative Services and had some of his property confiscated by them on\nSeptember 4th.\tWe're not going to reprint the Washington Post article as it's\navailable through other sources.  Instead, a summary:\n\n\tIn early July, SH bought an AT&T 3B1 (\"Unix PC\") with a 67MB drive for\na dirt-cheap $525.  He got Sys V 3.5 for another $200 but was dissatisfied\nwith much of the software they gave him (e.g. they gave him uucp version 1.1).\n\n\tWhen he was tagged by the feds, he had been downloading software (in\nthe form of C sources) from various AT&T systems.  According to reports, these\nincluded the Bell Labs installations at Naperville, Illinois and Murray Hill,\nNew Jersey.  Prosecutors said he also gained entry to (and downloaded software\nfrom) AT&T systems at a NATO installation in Burlington, North Carolina and\nRobins AFB in Georgia.\tAT&T claims he stole $1 million worth of software.\nSome of it was unreleased software taken from the Bell Labs systems that was\ngiven hypothetical price tags by Bell Labs spokespersons.  Agents took his\n3B1, two Atari STs he had in his room, and several diskettes.\n\n\tSH is 17 and apparently will be treated as a minor.  At the time of\nthis writing",
+  "url": "https://web.archive.org/web/20070318123526/http://www.phrack.org:80/archives/16/P16-11",
+  "query": "Wayback CDX url=www.phrack.org/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": null,
+  "extra": "bucket: unsorted \u00b7 original: http://www.phrack.org:80/archives/16/P16-11 \u00b7 host: www.phrack.org",
+  "mined_at": "2026-12-06T07:45:58Z"
  }
 ]
