@@ -6078,5 +6078,24 @@
   "extra": "center ARC \u00b7 nasa_id ARC-2009-ACD09-0108-005 \u00b7 keywords Asteroid",
   "module": "space",
   "mined_at": "2026-12-04T22:37:00Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "KSC-2011-5979",
+  "date": "2011-07-25",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/KSC-2011-5979/KSC-2011-5979~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/KSC-2011-5979/KSC-2011-5979~thumb.jpg",
+  "preview": "CAPE CANAVERAL, Fla. -- In the Press Site auditorium at NASA's Kennedy Space Center in Florida, a briefing was held to update media on the upcoming launch of NASA's Juno spacecraft. Seen here are Scott Bolton, Juno principal investigator with the Southwest Research Institute in San Antonio, Texas; Jan Chodas, Juno project manager with the Jet Propulsion Laboratory in Pasadena, Calif., and Kaelyn Badura, Pine Ridge High School, Deltona, Fla. high school student, Juno Education program participant",
+  "url": "https://images.nasa.gov/details/KSC-2011-5979",
+  "query": "images-api.nasa.gov q=\"radio telescope\"",
+  "extra": "center KSC \u00b7 nasa_id KSC-2011-5979 \u00b7 keywords juno, atlas v, briefing, elv missions",
+  "module": "space",
+  "mined_at": "2026-12-06T00:17:58Z"
  }
 ]
