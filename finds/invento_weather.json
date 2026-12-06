@@ -4998,5 +4998,25 @@
   "inventor": "\u738b\u7cbe\u745e",
   "module": "weather",
   "mined_at": "2026-12-05T08:12:47Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Intelligent systems for weather modification programs",
+  "date": "2021-06-17",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US20210176925A1/en",
+  "query": "google patents q=\"cloud seeding\" before 1940",
+  "extra": "patent US20210176925A1 \u00b7 inventor Thomas Peter DeFelice",
+  "patent_number": "US20210176925A1",
+  "inventor": "Thomas Peter DeFelice",
+  "module": "weather",
+  "mined_at": "2026-12-06T18:05:37Z"
  }
 ]

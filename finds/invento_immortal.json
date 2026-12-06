@@ -1878,5 +1878,25 @@
   "inventor": "\u585e\u5fb7\u91cc\u514b\u00b7\u6c57",
   "module": "immortal",
   "mined_at": "2026-12-04T04:35:07Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Decreasing cancer cell proliferation with WNT remaining active",
+  "date": "2016-01-26",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US9243048B2/en",
+  "query": "google patents q=\"immortality\" before 2000",
+  "extra": "patent US9243048B2 \u00b7 inventor Masayoshi Namba",
+  "patent_number": "US9243048B2",
+  "inventor": "Masayoshi Namba",
+  "module": "immortal",
+  "mined_at": "2026-12-06T18:05:32Z"
  }
 ]

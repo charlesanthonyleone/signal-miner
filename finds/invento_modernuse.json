@@ -10918,5 +10918,25 @@
   "inventor": "\uae40\ubc29\ud658",
   "module": "modernuse",
   "mined_at": "2026-12-06T07:51:34Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Auto-compensating spring for mechanical oscillatory spiral spring of clockwork &hellip;",
+  "date": "2002-02-13",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/EP0886195B1/en",
+  "query": "google patents q=\"clockwork\" cpc=G04B before 2000",
+  "extra": "patent EP0886195B1 \u00b7 inventor Jacques Baur",
+  "patent_number": "EP0886195B1",
+  "inventor": "Jacques Baur",
+  "module": "modernuse",
+  "mined_at": "2026-12-06T18:05:23Z"
  }
 ]
