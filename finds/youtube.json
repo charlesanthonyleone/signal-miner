@@ -14518,5 +14518,35 @@
   "query": "ytsearch \"home movie 8mm 1989\" views<=500",
   "extra": "category: old film \u00b7 1777s",
   "mined_at": "2026-12-07T00:25:44Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "WA/Telp: 082138909783 angsuran motor honda di jepara",
+  "date": "",
+  "dateLabel": "",
+  "count": 81,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/GY0vhyOlKbw/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/GY0vhyOlKbw",
+  "url": "https://www.youtube.com/watch?v=GY0vhyOlKbw",
+  "query": "ytsearch \"PICT 3890\" views<=100",
+  "extra": "category: raw clip \u00b7 40s",
+  "mined_at": "2026-12-07T13:47:04Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "Classic Television Commercials from 1972",
+  "date": "",
+  "dateLabel": "",
+  "count": 332,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/h2_ECTBH9DA/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/h2_ECTBH9DA",
+  "url": "https://www.youtube.com/watch?v=h2_ECTBH9DA",
+  "query": "ytsearch \"1970s tv commercial 1972\" views<=500",
+  "extra": "category: old tv \u00b7 1799s",
+  "mined_at": "2026-12-07T13:47:05Z"
  }
 ]

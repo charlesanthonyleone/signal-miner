@@ -7178,5 +7178,25 @@
   "inventor": "Thomas K. Overland Park McDonald",
   "module": "survival",
   "mined_at": "2026-12-06T00:36:42Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Method for reducing scaling in electrodeionization system",
+  "date": "2003-11-26",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CN1128657C/en",
+  "query": "google patents q=\"water purification\" cpc=C02F1 before 2000",
+  "extra": "patent CN1128657C \u00b7 inventor \u6234\u7ef4\u00b7\u5f17\u6d1b\u91cc\u5b89\u00b7\u6cf0\u897f\u8036",
+  "patent_number": "CN1128657C",
+  "inventor": "\u6234\u7ef4\u00b7\u5f17\u6d1b\u91cc\u5b89\u00b7\u6cf0\u897f\u8036",
+  "module": "survival",
+  "mined_at": "2026-12-07T13:58:35Z"
  }
 ]

@@ -34826,5 +34826,83 @@
   "preview": "FalldownOfRollingWheel.avi \u00b7 4.8M \u00b7 in https://cim.mcgill.ca/~rmsl/Index/Movies/",
   "extra": "open directory on cim.mcgill.ca",
   "mined_at": "2026-12-07T00:43:51Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "NeoMovie.swf",
+  "date": "2004-02-16",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "712 KB",
+  "ftype": "application/x-shockwave-flash",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "",
+  "kind": "link",
+  "src": "https://web.archive.org/web/20040216195018id_/http://members.tripod.com:80/~UNIVERSALMAGIC/NeoMovie.swf",
+  "url": "https://web.archive.org/web/20040216195018/http://members.tripod.com:80/~UNIVERSALMAGIC/NeoMovie.swf",
+  "query": "CDX members.tripod.com/~un* (resumable harvest)",
+  "preview": "application/x-shockwave-flash \u00b7 729142 bytes \u00b7 originally at http://members.tripod.com:80/~UNIVERSALMAGIC/NeoMovie.swf",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 application/x-shockwave-flash",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/~UNIVERSALMAGIC/NeoMovie.swf"
+   ]
+  ],
+  "mined_at": "2026-12-07T13:58:31Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "UTHHH.mpg",
+  "date": "2007-04-03",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "282 KB",
+  "ftype": "video/mpeg",
+  "host": "members.tripod.com",
+  "gated": true,
+  "thumb": "",
+  "kind": "link",
+  "src": "https://web.archive.org/web/20070403041409id_/http://members.tripod.com/~Undertaker4ever/UTHHH.mpg",
+  "url": "https://web.archive.org/web/20070403041409/http://members.tripod.com/~Undertaker4ever/UTHHH.mpg",
+  "query": "CDX members.tripod.com/~un* (resumable harvest)",
+  "preview": "video/mpeg \u00b7 288922 bytes \u00b7 originally at http://members.tripod.com/~Undertaker4ever/UTHHH.mpg",
+  "extra": "original host: members.tripod.com (offline) \u00b7 video/mpeg",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com/~Undertaker4ever/UTHHH.mpg"
+   ]
+  ],
+  "mined_at": "2026-12-07T13:58:31Z"
+ },
+ {
+  "source": "Wayback CDX (dead host)",
+  "title": "rubbles.swf",
+  "date": "2004-07-25",
+  "dateLabel": "captured",
+  "count": null,
+  "countLabel": "",
+  "size": "2721 KB",
+  "ftype": "application/x-shockwave-flash",
+  "host": "members.tripod.com:80",
+  "gated": true,
+  "thumb": "",
+  "kind": "link",
+  "src": "https://web.archive.org/web/20040725212744id_/http://members.tripod.com:80/~UNCONVENTIONAL/rubbles.swf",
+  "url": "https://web.archive.org/web/20040725212744/http://members.tripod.com:80/~UNCONVENTIONAL/rubbles.swf",
+  "query": "CDX members.tripod.com/~un* (resumable harvest)",
+  "preview": "application/x-shockwave-flash \u00b7 2786772 bytes \u00b7 originally at http://members.tripod.com:80/~UNCONVENTIONAL/rubbles.swf",
+  "extra": "original host: members.tripod.com:80 (offline) \u00b7 application/x-shockwave-flash",
+  "links": [
+   [
+    "original URL",
+    "http://members.tripod.com:80/~UNCONVENTIONAL/rubbles.swf"
+   ]
+  ],
+  "mined_at": "2026-12-07T13:58:31Z"
  }
 ]

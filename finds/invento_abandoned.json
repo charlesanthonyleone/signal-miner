@@ -10758,5 +10758,25 @@
   "inventor": "Herman Granek",
   "module": "abandoned",
   "mined_at": "2026-12-06T07:51:32Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Game apparatus",
+  "date": "1975-07-22",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US3895804A/en",
+  "query": "google patents q=\"game apparatus\" cpc=A63F before 1980",
+  "extra": "patent US3895804A \u00b7 inventor Elizabeth Anna Lee",
+  "patent_number": "US3895804A",
+  "inventor": "Elizabeth Anna Lee",
+  "module": "abandoned",
+  "mined_at": "2026-12-07T13:58:32Z"
  }
 ]
