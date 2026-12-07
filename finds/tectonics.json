@@ -1987,5 +1987,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-12-06T00:17:57Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 2400:cb00:1037::/48",
+  "date": "2026-12-07",
+  "dateLabel": "sampled",
+  "count": 0,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "10.9 km \u00b7 Mariana",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"2400:cb00:1037::/48\",\n  \"origin\": \"13335\",\n  \"time\": \"2025-06-16T16:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"2400:cb00:1037::/48\",\n  \"origin\": \"13335\",\n  \"time\": \"2026-12-06T16:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 313,\n   \"total_ris_peers\": 313\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 13335,\n   \"route_objects\": [\n    \"APNIC\",\n    \"RADB\"\n   ]\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/2400:cb00:1037::/48",
+  "query": "RIPEstat routing-status 2400:cb00:1037::/48",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-12-07T00:25:41Z"
  }
 ]
