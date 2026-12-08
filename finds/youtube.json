@@ -14548,5 +14548,50 @@
   "query": "ytsearch \"1970s tv commercial 1972\" views<=500",
   "extra": "category: old tv \u00b7 1799s",
   "mined_at": "2026-12-07T13:47:05Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "AT&T - 'How to Write a Small Business Success Story' (90s) - Vintage 1988 TV Commercial",
+  "date": "",
+  "dateLabel": "",
+  "count": 9,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/TQxKvd6Uwxw/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/TQxKvd6Uwxw",
+  "url": "https://www.youtube.com/watch?v=TQxKvd6Uwxw",
+  "query": "ytsearch \"1990s tv broadcast 1988\" views<=500",
+  "extra": "category: old tv \u00b7 90s",
+  "mined_at": "2026-12-08T04:33:21Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "WOC Tape 1467 Station Promos Compilation - 1988/1990",
+  "date": "",
+  "dateLabel": "",
+  "count": 246,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/jGswu1y870g/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/jGswu1y870g",
+  "url": "https://www.youtube.com/watch?v=jGswu1y870g",
+  "query": "ytsearch \"1990s tv broadcast 1988\" views<=500",
+  "extra": "category: old tv \u00b7 407s",
+  "mined_at": "2026-12-08T04:33:21Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "The Wonder Years (1988): The Rise and Fall of a 90s Classic",
+  "date": "",
+  "dateLabel": "",
+  "count": 241,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/iKJWWWowT0E/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/iKJWWWowT0E",
+  "url": "https://www.youtube.com/watch?v=iKJWWWowT0E",
+  "query": "ytsearch \"1990s tv broadcast 1988\" views<=500",
+  "extra": "category: old tv \u00b7 847s",
+  "mined_at": "2026-12-08T04:33:21Z"
  }
 ]

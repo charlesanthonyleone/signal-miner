@@ -17440,5 +17440,24 @@
   "extra": "agency-published traffic cam \u00b7 SR-22 : (160) Beach Boulevard \u00b7 HLS: https://wzmedia.dot.ca.gov/D12/WB22BEACH.stream/playlist.m3u8 \u00b7 no auth \u00b7 not scanned by us",
   "module": "cameras",
   "mined_at": "2026-12-07T00:25:14Z"
+ },
+ {
+  "source": "Caltrans public CCTV",
+  "title": "FRE-41-AT SHAW AVE",
+  "date": "2026-11-03",
+  "dateLabel": "frame",
+  "count": null,
+  "countLabel": "",
+  "kind": "cam",
+  "depth": "3 km \u00b7 abyssal",
+  "mime": "image/jpeg",
+  "thumb": "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre41atshawave/fre41atshawave.jpg",
+  "src": "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre41atshawave/fre41atshawave.jpg",
+  "url": "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre41atshawave/fre41atshawave.jpg",
+  "preview": "still \u00b7 image/jpeg\nSR-41 \u00b7 Fresno, CA\npublic highway CCTV (agency-published)",
+  "query": "Caltrans open JSON d6",
+  "extra": "agency-published traffic cam \u00b7 FRE-41-AT SHAW AVE \u00b7 HLS: https://wzmedia.dot.ca.gov/D6/41_Shaw.stream/playlist.m3u8 \u00b7 no auth \u00b7 not scanned by us",
+  "module": "cameras",
+  "mined_at": "2026-12-08T04:32:17Z"
  }
 ]

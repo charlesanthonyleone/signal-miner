@@ -34904,5 +34904,25 @@
    ]
   ],
   "mined_at": "2026-12-07T13:58:31Z"
+ },
+ {
+  "source": "Open Directory (index)",
+  "title": "RHHR3mtns.mp4",
+  "date": "2013-09-15",
+  "dateLabel": "modified",
+  "count": null,
+  "countLabel": "",
+  "size": "3.5M",
+  "ftype": "video/mp4",
+  "host": "cim.mcgill.ca",
+  "gated": true,
+  "thumb": "",
+  "kind": "video",
+  "src": "https://cim.mcgill.ca/~rmsl/Index/Movies/RHHR3mtns.mp4",
+  "url": "https://cim.mcgill.ca/~rmsl/Index/Movies/RHHR3mtns.mp4",
+  "query": "open-directory index (odbig) video extensions",
+  "preview": "RHHR3mtns.mp4 \u00b7 3.5M \u00b7 in https://cim.mcgill.ca/~rmsl/Index/Movies/",
+  "extra": "open directory on cim.mcgill.ca",
+  "mined_at": "2026-12-08T04:38:02Z"
  }
 ]
