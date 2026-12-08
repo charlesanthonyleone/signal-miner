@@ -2298,5 +2298,25 @@
   "inventor": "Leela Keshavan",
   "module": "mindctl",
   "mined_at": "2026-12-06T18:05:34Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Methods and systems for slowing brain atrophy",
+  "date": "2026-11-12",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US20260355513A1/en",
+  "query": "google patents q=\"brain wave\" cpc=A61N1/36 before 1940",
+  "extra": "patent US20260355513A1 \u00b7 inventor Zachary MALCHANO",
+  "patent_number": "US20260355513A1",
+  "inventor": "Zachary MALCHANO",
+  "module": "mindctl",
+  "mined_at": "2026-12-08T18:49:38Z"
  }
 ]

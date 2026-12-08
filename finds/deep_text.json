@@ -15400,5 +15400,39 @@
   "bucket": null,
   "extra": "bucket: unsorted \u00b7 dir: https://www.ibiblio.org/pub/docs/nc-supreme-court/nov0293/",
   "mined_at": "2026-12-08T04:30:50Z"
+ },
+ {
+  "source": "Wayback CDX text/plain",
+  "title": "www.ibiblio.org:80/afuller/hits/04-101/101-04-28.stat",
+  "date": "2001-05-27",
+  "dateLabel": "captured",
+  "count": 1244,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "3 km \u00b7 abyssal",
+  "mime": "text/plain",
+  "preview": "\nBasic Web Statistics for 04/28/101\n-----------------------------------\n\n:                    woos-max2-cs-7.dial.bright.net   209.143.18.75    21\n:                                  j200.inktomi.com 209.185.143.138     6\n:                 lsanca1-ar12-141-179.dsl.gtei.net    4.41.141.179     9\n:        adsl-216-101-234-42.dsl.snfc21.pacbell.net  216.101.234.42    10\n:                sdcax50-018.dialup.optusnet.com.au  198.142.204.18     2\n:               proxy1-external.edgewd1.ky.home.com    24.4.252.236     5\n:               proxy2-external.edgewd1.ky.home.com    24.4.252.237     4\n:                              AC9D0BB4.ipt.aol.com  172.157.11.180     3\n:                      gre23501-1.gw.connect.com.au  203.63.125.215     8\n:                 host213-122-244-30.btinternet.com  213.122.244.30     7\n:                                            noname    12.29.13.171    11\n:                               fw065.starcat.ne.jp  210.132.116.65     7\n:                  user120.net071.fl.sprint-hsd.net    209.26.3.120    18\n:                  apnc212.216.216.211.in-addr.arpa  211.216.216.41    19\n:                             12.70.252.64.snet.net    64.252.70.12     9\n\ntotal unique hosts \t15\n\n;                /mascot/images/ready_to_rumble.jpg    2\n;                         /mascot/images/lifing.gif    2\n;                  /mascot/images/dorm_computer.gif    1\n;                               /mascot/school.html    3\n;                              /mascot/pregame.html    2\n;      ",
+  "url": "https://web.archive.org/web/20010527030950/http://www.ibiblio.org:80/afuller/hits/04-101/101-04-28.stat",
+  "query": "Wayback CDX url=www.ibiblio.org/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": null,
+  "extra": "bucket: unsorted \u00b7 original: http://www.ibiblio.org:80/afuller/hits/04-101/101-04-28.stat \u00b7 host: www.ibiblio.org",
+  "mined_at": "2026-12-08T18:44:50Z"
+ },
+ {
+  "source": "Wayback CDX text/plain",
+  "title": "hermetic.com/_export/raw/achad/misc/liberqna",
+  "date": "2017-01-15",
+  "dateLabel": "captured",
+  "count": 6129,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "1.5 km \u00b7 bathypelagic",
+  "mime": "text/plain",
+  "preview": "  * [[../../index.html|{{:../../images/breadcrumb-menu.png?0x20}}]]\n    * [[../../about/index.html|About]]\n    * [[../../contact/index.html|Contact]]\n    * [[../../participate/index.html|Participate]]\n    * [[../../patron/index.html|Become a Patron]]\n    * \\\\\nSections\n    * [[../../features/index.html|Features]]\n    * [[../../fellows/index.html|Fellows]]\n    * [[../../figures/index.html|Figures]]\n    * [[../../forms/index.html|Forms]]\n    * [[../../reflections/index.html|Reflections]]\n    * \\\\\nFollow the library\n    * [[http://library.hrmtc.com/|Blog]]\n    * [[https://twitter.com/hermeticlibrary/|Twitter]]\n    * [[https://facebook.com/hermeticlibrary/|Facebook]]\n    * [[https://tumblr.hrmtc.com/|Tumblr]]\n    * [[https://www.google.com/+HermeticLibraryPage|Google+]]\n    * [[http://bbs.hrmtc.com/|BBS]]\n  * \u00a0\n  * [[../index.html|Achad]]\n\n\n\n[[http://hermetic.com/search/|//search//]][[liberqna.htm#|//add//]][[http://bbs.hrmtc.com/|//forum//]][[../../metadata.php?uri=%252Fachad%252Fmisc%252Fliberqna.htm&html|//info//]]\n\n===== Bookmark this page on these social networks =====\n\nThe javascript bookmark tool appears to not be working or you have javascript disabled\n\u00a0\n\n[[http://www.facebook.com/hermeticlibrary|Like this page on Facebook]]\\\\\n\n\n[[http://www.facebook.com/hermeticlibrary|Like THL on Facebook]]\\\\\n\n\n\u00a0\n\n[[|+1 this page on Google]]\n\n\n[[|+1 THL on Google]]\n\n\n\u00a0\n\n\u00a0\n\nThe javascript metadata tool appears to not be working or you have javascript disabled \n\n\u00a0\n\n\u00a0\n\nJoin the\\\\\n[[http://b",
+  "url": "https://web.archive.org/web/20170115021044/https://hermetic.com/_export/raw/achad/misc/liberqna",
+  "query": "Wayback CDX url=www.hermetic.com/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": "grimoire",
+  "extra": "bucket: grimoire \u00b7 original: https://hermetic.com/_export/raw/achad/misc/liberqna \u00b7 host: www.hermetic.com",
+  "mined_at": "2026-12-08T18:44:50Z"
  }
 ]

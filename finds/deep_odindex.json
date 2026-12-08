@@ -106258,5 +106258,145 @@
    ]
   ],
   "mined_at": "2026-12-08T04:35:33Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "TIMESTAMP",
+  "date": "2026-12-08 02:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "35",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/FreeBSD/releases/TIMESTAMP",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 35 \u00b7 2026-12-08 02:00 \u00b7 in https://mirror.aarnet.edu.au/pub/FreeBSD/releases/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/FreeBSD/releases/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/FreeBSD/releases/"
+   ]
+  ],
+  "mined_at": "2026-12-08T18:47:37Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "dir.sizes",
+  "date": "2026-12-07 10:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.8K",
+  "ftype": "other",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/FreeBSD/dir.sizes",
+  "mime": "other/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "other \u00b7 3.8K \u00b7 2026-12-07 10:00 \u00b7 in https://mirror.aarnet.edu.au/pub/FreeBSD/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/FreeBSD/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/FreeBSD/"
+   ]
+  ],
+  "mined_at": "2026-12-08T18:47:37Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "last-updated",
+  "date": "2026-12-08 18:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "11",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/alpine/last-updated",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 11 \u00b7 2026-12-08 18:00 \u00b7 in https://mirror.aarnet.edu.au/pub/alpine/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/alpine/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/alpine/"
+   ]
+  ],
+  "mined_at": "2026-12-08T18:47:37Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "MIRRORS.txt",
+  "date": "2026-12-07 23:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.7K",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/alpine/MIRRORS.txt",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 3.7K \u00b7 2026-12-07 23:00 \u00b7 in https://mirror.aarnet.edu.au/pub/alpine/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/alpine/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/alpine/"
+   ]
+  ],
+  "mined_at": "2026-12-08T18:47:37Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "TIMESTAMP",
+  "date": "2026-12-08 02:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "35",
+  "ftype": "text",
+  "host": "mirror.aarnet.edu.au",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://mirror.aarnet.edu.au/pub/FreeBSD/TIMESTAMP",
+  "mime": "text/*",
+  "query": "random descent from https://mirror.aarnet.edu.au/pub/",
+  "kw": "",
+  "preview": "text \u00b7 35 \u00b7 2026-12-08 02:00 \u00b7 in https://mirror.aarnet.edu.au/pub/FreeBSD/",
+  "extra": "host: mirror.aarnet.edu.au \u00b7 dir: https://mirror.aarnet.edu.au/pub/FreeBSD/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://mirror.aarnet.edu.au/pub/FreeBSD/"
+   ]
+  ],
+  "mined_at": "2026-12-08T18:47:37Z"
  }
 ]
