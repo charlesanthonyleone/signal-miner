@@ -15434,5 +15434,22 @@
   "bucket": "grimoire",
   "extra": "bucket: grimoire \u00b7 original: https://hermetic.com/_export/raw/achad/misc/liberqna \u00b7 host: www.hermetic.com",
   "mined_at": "2026-12-08T18:44:50Z"
+ },
+ {
+  "source": "Wayback CDX text/plain",
+  "title": "www.gutenberg.org/cache/epub/10032/pg10032.txt.utf8",
+  "date": "2024-05-03",
+  "dateLabel": "captured",
+  "count": 45685,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "6 km \u00b7 hadal",
+  "mime": "text/plain",
+  "preview": "\ufeffThe Project Gutenberg eBook of Punchinello, Volume 1, No. 24, September 10, 1870\r\n    \r\nThis ebook is for the use of anyone anywhere in the United States and\r\nmost other parts of the world at no cost and with almost no restrictions\r\nwhatsoever. You may copy it, give it away or re-use it under the terms\r\nof the Project Gutenberg License included with this ebook or online\r\nat www.gutenberg.org. If you are not located in the United States,\r\nyou will have to check the laws of the country where you are located\r\nbefore using this eBook.\r\n\r\nTitle: Punchinello, Volume 1, No. 24, September 10, 1870\r\n\r\n\r\nAuthor: Various\r\n\r\nRelease date: November 1, 2003 [eBook #10032]\r\n                Most recently updated: December 19, 2020\r\n\r\nLanguage: English\r\n\r\n\r\n\r\n*** START OF THE PROJECT GUTENBERG EBOOK PUNCHINELLO, VOLUME 1, NO. 24, SEPTEMBER 10, 1870 ***\r\n\r\n\r\n\r\nProduced by Cornell University, Joshua Hutchinson,\r\nSteve Schulze and the Online Distributed Proofreading Team.\r\n\r\n\r\n\r\n\r\n\r\n  +--------------------------------------------------------------+\r\n  |                                                              |\r\n  |                           CONANT'S                           |\r\n  |                                                              |\r\n  |                        PATENT BINDERS                        |\r\n  |                                                              |\r\n  |                             FOR                              |\r\n  |                                          ",
+  "url": "https://web.archive.org/web/20240503130817/https://www.gutenberg.org/cache/epub/10032/pg10032.txt.utf8",
+  "query": "Wayback CDX url=www.gutenberg.org/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": "patent",
+  "extra": "bucket: patent \u00b7 original: https://www.gutenberg.org/cache/epub/10032/pg10032.txt.utf8 \u00b7 host: www.gutenberg.org",
+  "mined_at": "2026-12-09T06:05:10Z"
  }
 ]

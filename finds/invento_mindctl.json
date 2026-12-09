@@ -2318,5 +2318,25 @@
   "inventor": "Zachary MALCHANO",
   "module": "mindctl",
   "mined_at": "2026-12-08T18:49:38Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " System and method of improving sleep",
+  "date": "2022-09-27",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US11452839B2/en",
+  "query": "google patents q=\"mind control\" before 1960",
+  "extra": "patent US11452839B2 \u00b7 inventor Alexander Poltorak",
+  "patent_number": "US11452839B2",
+  "inventor": "Alexander Poltorak",
+  "module": "mindctl",
+  "mined_at": "2026-12-09T06:17:46Z"
  }
 ]

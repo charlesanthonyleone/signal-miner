@@ -1958,5 +1958,25 @@
   "inventor": "\ube0c\ub77c\uc774\uc5b8 \uc170\ubc84",
   "module": "immortal",
   "mined_at": "2026-12-08T18:49:37Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Chest compression devices for use with imaging systems, and methods of use of &hellip;",
+  "date": "2023-11-07",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US11806305B2/en",
+  "query": "google patents q=\"reviving\" cpc=A61H31 before 1960",
+  "extra": "patent US11806305B2 \u00b7 inventor Uday Kiran V. Illindala",
+  "patent_number": "US11806305B2",
+  "inventor": "Uday Kiran V. Illindala",
+  "module": "immortal",
+  "mined_at": "2026-12-09T06:17:45Z"
  }
 ]

@@ -2055,5 +2055,22 @@
   "extra": "possible origin changes visible in origins list",
   "module": "tectonics",
   "mined_at": "2026-12-08T18:46:25Z"
+ },
+ {
+  "source": "RIPEstat BGP",
+  "title": "routing status 65.153.212.0/24",
+  "date": "2026-12-09",
+  "dateLabel": "sampled",
+  "count": 323,
+  "countLabel": "RIS peers seeing",
+  "kind": "meta",
+  "depth": "3 km \u00b7 abyssal",
+  "mime": "bgp/status",
+  "preview": "{\n \"first_seen\": {\n  \"prefix\": \"65.153.212.0/24\",\n  \"origin\": \"3356\",\n  \"time\": \"2022-09-10T00:00:00\"\n },\n \"last_seen\": {\n  \"prefix\": \"65.153.212.0/24\",\n  \"origin\": \"3356\",\n  \"time\": \"2026-12-09T00:00:00\"\n },\n \"visibility\": {\n  \"v4\": {\n   \"ris_peers_seeing\": 323,\n   \"total_ris_peers\": 323\n  },\n  \"v6\": {\n   \"ris_peers_seeing\": 0,\n   \"total_ris_peers\": 0\n  }\n },\n \"origins\": [\n  {\n   \"origin\": 3356,\n   \"route_objects\": []\n  }\n ]\n}",
+  "url": "https://stat.ripe.net/65.153.212.0/24",
+  "query": "RIPEstat routing-status 65.153.212.0/24",
+  "extra": "possible origin changes visible in origins list",
+  "module": "tectonics",
+  "mined_at": "2026-12-09T06:05:50Z"
  }
 ]

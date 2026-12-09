@@ -9078,5 +9078,25 @@
   "inventor": "\ub178\uc724\ud638",
   "module": "formulas",
   "mined_at": "2026-12-07T00:43:54Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " BITTER LIQUEUR AND PROCEDURE FOR ITS PREPARATION",
+  "date": "1986-05-28",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/IT1128536B/en",
+  "query": "google patents q=\"liqueur\" cpc=C12G before 2000",
+  "extra": "patent IT1128536B \u00b7 inventor Peter Schwarz",
+  "patent_number": "IT1128536B",
+  "inventor": "Peter Schwarz",
+  "module": "formulas",
+  "mined_at": "2026-12-09T06:17:36Z"
  }
 ]
