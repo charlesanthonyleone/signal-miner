@@ -15451,5 +15451,22 @@
   "bucket": "patent",
   "extra": "bucket: patent \u00b7 original: https://www.gutenberg.org/cache/epub/10032/pg10032.txt.utf8 \u00b7 host: www.gutenberg.org",
   "mined_at": "2026-12-09T06:05:10Z"
+ },
+ {
+  "source": "Common Crawl text/plain",
+  "title": "www.textfiles.com/computers/noise_1.txt",
+  "date": "2026-09-11",
+  "dateLabel": "captured",
+  "count": 3424,
+  "countLabel": "bytes",
+  "kind": "meta",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "text/plain",
+  "preview": "Modem Noise Killer (alpha version)\r\n\r\nWith this circuit diagram, some basic tools including a soldering iron, and\r\nfour or five components from Radio Shack, you should be able to cut the\r\nnoise/garbage that appears on your computer's screen.\r\n\r\nI started this project out of frustration at using a US Robotics 2400 baud\r\nmodem and getting a fare amount of junk when connecting at that speed. Knowing\r\nthat capacitors make good noise filters, I threw this together.\r\n\r\nThis is very easy to build, however conditions may be different due to modem\r\ntype, amount of line noise, old or new switching equipment (Bell's equipment),\r\nand on and on. So it may not work as well for you in every case. If it does\r\nwork, or if you've managed to tweek it to your computer/modem setup I' d like\r\nto hear from you.\r\n\r\nI'd also appreciate any of you electronic wizzards out there wanting to offer\r\nany improvements. Let's make this work for everyone!\r\n\r\nPlease read this entire message and see if you understand it before you begin.\r\n\r\nOK, what you' ll need from Radio Shack:\r\n\r\n1 #279-374 Modular line cord if you don't already have one. You won't need one\r\nif your phone has a modular plug in its base. $4.95\r\n\r\n1 #279-420 Modular surface mount jack (4 or 6 conductor) $4.49\r\n\r\n1 #271-1720 Potentiometer. This is a 5k audio taper variable resistor. $1.09\r\n\r\n1 #272-1055 Capacitor. Any non-polarized 1.0 to 1.5 uf cap should do. Paper,\r\nMylar, or metal film caps should be used, although #272-996 may work as well.\r",
+  "url": "http://www.textfiles.com/computers/noise_1.txt",
+  "query": "Common Crawl url=www.textfiles.com/* mime:text/plain (host from obscure-TLD crawl)",
+  "bucket": "folkmagic",
+  "extra": "bucket: folkmagic \u00b7 original: http://www.textfiles.com/computers/noise_1.txt \u00b7 host: www.textfiles.com",
+  "mined_at": "2026-12-09T21:24:40Z"
  }
 ]

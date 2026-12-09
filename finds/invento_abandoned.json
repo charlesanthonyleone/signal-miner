@@ -11038,5 +11038,25 @@
   "inventor": "Croonborg Harold",
   "module": "abandoned",
   "mined_at": "2026-12-08T18:49:23Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Amusement device.",
+  "date": "1909-08-17",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US931139A/en",
+  "query": "google patents q=\"amusement device\" cpc=A63G before 1980",
+  "extra": "patent US931139A \u00b7 inventor Fredric W Nall",
+  "patent_number": "US931139A",
+  "inventor": "Fredric W Nall",
+  "module": "abandoned",
+  "mined_at": "2026-12-09T21:30:56Z"
  }
 ]

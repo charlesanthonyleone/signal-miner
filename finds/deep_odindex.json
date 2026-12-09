@@ -107602,5 +107602,1181 @@
    ]
   ],
   "mined_at": "2026-12-09T06:09:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "base79.tgz",
+  "date": "2026-05-06 21:59",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "227M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/base79.tgz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 227M \u00b7 2026-05-06 21:59 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "INSTALL.riscv64",
+  "date": "2026-05-06 22:47",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "34K",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/INSTALL.riscv64",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 34K \u00b7 2026-05-06 22:47 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song70.ogg",
+  "date": "2021-10-05 17:52",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.1M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song70.ogg",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 3.1M \u00b7 2021-10-05 17:52 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song60e.ogg",
+  "date": "2016-08-24 22:37",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "7.8M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song60e.ogg",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 7.8M \u00b7 2016-08-24 22:37 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ChangeLog.59",
+  "date": "2020-09-27 19:28",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "8.4M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/ChangeLog.59",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 8.4M \u00b7 2020-09-27 19:28 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ChangeLog.55",
+  "date": "2018-10-13 17:16",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.8M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/ChangeLog.55",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 4.8M \u00b7 2018-10-13 17:16 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/Changelogs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song56.mp3",
+  "date": "2014-09-21 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "7.1M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song56.mp3",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 7.1M \u00b7 2014-09-21 03:00 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song58a.ogg",
+  "date": "2015-10-16 01:50",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.1M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song58a.ogg",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 3.1M \u00b7 2015-10-16 01:50 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song59a.ogg",
+  "date": "2016-03-08 17:36",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.5M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song59a.ogg",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 5.5M \u00b7 2016-03-08 17:36 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "SHA256.sig",
+  "date": "2026-05-07 02:42",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.5K",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/SHA256.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 1.5K \u00b7 2026-05-07 02:42 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "BOOTRISCV64.EFI",
+  "date": "2026-05-06 20:20",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "146K",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/BOOTRISCV64.EFI",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 146K \u00b7 2026-05-06 20:20 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/riscv64/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "song68.mp3",
+  "date": "2020-10-17 00:12",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "7.8M",
+  "ftype": "audio",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/song68.mp3",
+  "mime": "audio/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "audio \u00b7 7.8M \u00b7 2020-10-17 00:12 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/songs/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "fullfiletimelist-fedora",
+  "date": "09-Dec-2026 02:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "199M",
+  "ftype": "text",
+  "host": "ftp.ussg.iu.edu",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.ussg.iu.edu/linux/fedora/fullfiletimelist-fedora",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.ussg.iu.edu/",
+  "kw": "",
+  "preview": "text \u00b7 199M \u00b7 09-Dec-2026 02:53 \u00b7 in https://ftp.ussg.iu.edu/linux/fedora/",
+  "extra": "host: ftp.ussg.iu.edu \u00b7 dir: https://ftp.ussg.iu.edu/linux/fedora/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.ussg.iu.edu/linux/fedora/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "imagelist-fedora",
+  "date": "09-Dec-2026 02:53",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "46K",
+  "ftype": "text",
+  "host": "ftp.ussg.iu.edu",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.ussg.iu.edu/linux/fedora/imagelist-fedora",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.ussg.iu.edu/",
+  "kw": "",
+  "preview": "text \u00b7 46K \u00b7 09-Dec-2026 02:53 \u00b7 in https://ftp.ussg.iu.edu/linux/fedora/",
+  "extra": "host: ftp.ussg.iu.edu \u00b7 dir: https://ftp.ussg.iu.edu/linux/fedora/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.ussg.iu.edu/linux/fedora/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.1pre4.tar.gz",
+  "date": "2003-07-31 11:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.0M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.1pre4.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 3.0M \u00b7 2003-07-31 11:39 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre1.tar.gz",
+  "date": "2004-01-23 16:26",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.1M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre1.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 4.1M \u00b7 2004-01-23 16:26 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Japanese.BIG.tar.gz",
+  "date": "1999-12-26 23:14",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.2M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Japanese.BIG.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 2.2M \u00b7 1999-12-26 23:14 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Japanese-X.tar.gz",
+  "date": "1998-03-26 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "845K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/Japanese-X.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 845K \u00b7 1998-03-26 03:00 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre3.tar.gz.sig",
+  "date": "2004-02-23 12:08",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre3.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2004-02-23 12:08 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2.1.tar.gz",
+  "date": "2004-08-20 17:12",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.3M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2.1.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 4.3M \u00b7 2004-08-20 17:12 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Chinese-BIG.tar.gz",
+  "date": "1998-03-26 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "7.9M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/Chinese-BIG.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 7.9M \u00b7 1998-03-26 03:00 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Type1.tar.gz",
+  "date": "1999-12-26 23:24",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.8M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Type1.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 1.8M \u00b7 1999-12-26 23:24 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre0.tar.gz",
+  "date": "2004-01-23 15:58",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.1M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre0.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 4.1M \u00b7 2004-01-23 15:58 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "TrueType.tar.gz",
+  "date": "1999-12-26 23:22",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "538K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/TrueType.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 538K \u00b7 1999-12-26 23:22 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Japanese.X.tar.gz",
+  "date": "1999-12-26 23:16",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "863K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Japanese.X.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 863K \u00b7 1999-12-26 23:16 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.3.5.tar.gz",
+  "date": "2006-07-20 06:18",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.6M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.3.5.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 3.6M \u00b7 2006-07-20 06:18 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.1pre8.tar.gz.sig",
+  "date": "2003-11-04 15:44",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.1pre8.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2003-11-04 15:44 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "16dots.tar.gz",
+  "date": "1999-12-26 22:34",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.5M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/16dots.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 4.5M \u00b7 1999-12-26 22:34 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.3.4.tar.gz",
+  "date": "2006-01-04 15:40",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "3.5M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.3.4.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 3.5M \u00b7 2006-01-04 15:40 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Chinese.tar.gz",
+  "date": "1999-12-26 23:09",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "6.7M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Chinese.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 6.7M \u00b7 1999-12-26 23:09 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre0.tar.gz.sig",
+  "date": "2004-01-23 15:31",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre0.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2004-01-23 15:31 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Japanese.tar.gz",
+  "date": "1999-12-26 23:19",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.8M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Japanese.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 1.8M \u00b7 1999-12-26 23:19 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "README-split",
+  "date": "1998-03-26 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.2K",
+  "ftype": "text",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/README-split",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "text \u00b7 1.2K \u00b7 1998-03-26 03:00 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre2.tar.gz.sig",
+  "date": "2004-01-27 15:33",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre2.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2004-01-27 15:33 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "48dots.tar.gz",
+  "date": "1998-03-26 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.0M",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/48dots.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 2.0M \u00b7 1998-03-26 03:00 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.3pre3.tar.gz.sig",
+  "date": "2004-12-11 01:59",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.3pre3.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2004-12-11 01:59 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.3.1.tar.gz.sig",
+  "date": "2005-03-22 18:32",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.3.1.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2005-03-22 18:32 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.1pre5.tar.gz.sig",
+  "date": "2003-09-18 13:36",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.1pre5.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2003-09-18 13:36 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "tla-1.2pre1.tar.gz.sig",
+  "date": "2004-01-23 15:58",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "65",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/gnu-arch/tla-1.2pre1.tar.gz.sig",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 65 \u00b7 2004-01-23 15:58 \u00b7 in https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/gnu-arch/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/gnu-arch/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "European-BIG.tar.gz",
+  "date": "1998-03-26 03:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "6.9K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/European-BIG.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 6.9K \u00b7 1998-03-26 03:00 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.1-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "README.split",
+  "date": "1999-12-26 23:21",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "2.0K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/README.split",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 2.0K \u00b7 1999-12-26 23:21 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "Misc.tar.gz",
+  "date": "1999-12-26 23:21",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "77K",
+  "ftype": "other",
+  "host": "ftp.gnu.org",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/Misc.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.gnu.org/old-gnu/",
+  "kw": "",
+  "preview": "other \u00b7 77K \u00b7 1999-12-26 23:21 \u00b7 in https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "extra": "host: ftp.gnu.org \u00b7 dir: https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.gnu.org/old-gnu/intlfonts/intlfonts-1.2-split/"
+   ]
+  ],
+  "mined_at": "2026-12-09T21:29:05Z"
  }
 ]

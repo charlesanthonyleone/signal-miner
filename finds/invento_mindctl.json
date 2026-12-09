@@ -2338,5 +2338,25 @@
   "inventor": "Alexander Poltorak",
   "module": "mindctl",
   "mined_at": "2026-12-09T06:17:46Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Providing outside stimulus to aid in sleep",
+  "date": "2025-11-05",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/EP4359048B1/en",
+  "query": "google patents q=\"subliminal\" cpc=A61M21 before 1940",
+  "extra": "patent EP4359048B1 \u00b7 inventor Kody Lee Karschnik",
+  "patent_number": "EP4359048B1",
+  "inventor": "Kody Lee Karschnik",
+  "module": "mindctl",
+  "mined_at": "2026-12-09T21:31:13Z"
  }
 ]

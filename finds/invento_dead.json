@@ -898,5 +898,25 @@
   "inventor": "Francisco Javier Antunez Rangel",
   "module": "dead",
   "mined_at": "2026-12-08T18:49:36Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Remotely controllable spirit box for paranormal communication",
+  "date": "2026-10-28",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/GB2705667A/en",
+  "query": "google patents q=\"spirit communication\" before 1980",
+  "extra": "patent GB2705667A \u00b7 inventor Edward Frank Ashford Sam",
+  "patent_number": "GB2705667A",
+  "inventor": "Edward Frank Ashford Sam",
+  "module": "dead",
+  "mined_at": "2026-12-09T21:31:09Z"
  }
 ]
