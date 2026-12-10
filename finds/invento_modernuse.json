@@ -11018,5 +11018,25 @@
   "inventor": "",
   "module": "modernuse",
   "mined_at": "2026-12-09T21:30:58Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Mechanism inserted between a clockwork movement and a musical movement",
+  "date": "1961-09-30",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CH357347A/en",
+  "query": "google patents q=\"clockwork\" cpc=G04B before 1960",
+  "extra": "patent CH357347A \u00b7 inventor Lebet Jean",
+  "patent_number": "CH357347A",
+  "inventor": "Lebet Jean",
+  "module": "modernuse",
+  "mined_at": "2026-12-10T10:02:53Z"
  }
 ]

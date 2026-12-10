@@ -9138,5 +9138,25 @@
   "inventor": "Paula A. Gerlat",
   "module": "formulas",
   "mined_at": "2026-12-09T21:30:59Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Process for the preparation of a hydrolyzed product from whole grain",
+  "date": "1981-08-04",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/US4282319A/en",
+  "query": "google patents q=\"liqueur\" cpc=C12G before 1980",
+  "extra": "patent US4282319A \u00b7 inventor Ernst Conrad",
+  "patent_number": "US4282319A",
+  "inventor": "Ernst Conrad",
+  "module": "formulas",
+  "mined_at": "2026-12-10T10:02:53Z"
  }
 ]

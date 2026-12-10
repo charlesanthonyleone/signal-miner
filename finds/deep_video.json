@@ -34944,5 +34944,25 @@
   "preview": "SprottIntro.avi \u00b7 8.1M \u00b7 in https://sprott.physics.wisc.edu/wop/Movies/",
   "extra": "open directory on sprott.physics.wisc.edu",
   "mined_at": "2026-12-09T06:17:32Z"
+ },
+ {
+  "source": "Open Directory (index)",
+  "title": "MOV2.avi",
+  "date": "2010-03-29",
+  "dateLabel": "modified",
+  "count": null,
+  "countLabel": "",
+  "size": "12M",
+  "ftype": "video/avi",
+  "host": "cim.mcgill.ca",
+  "gated": true,
+  "thumb": "",
+  "kind": "link",
+  "src": "https://cim.mcgill.ca/~rmsl/Index/Movies/MOV2.avi",
+  "url": "https://cim.mcgill.ca/~rmsl/Index/Movies/MOV2.avi",
+  "query": "open-directory index (odbig) video extensions",
+  "preview": "MOV2.avi \u00b7 12M \u00b7 in https://cim.mcgill.ca/~rmsl/Index/Movies/",
+  "extra": "open directory on cim.mcgill.ca",
+  "mined_at": "2026-12-10T10:02:50Z"
  }
 ]

@@ -108778,5 +108778,229 @@
    ]
   ],
   "mined_at": "2026-12-09T21:29:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "robots.txt",
+  "date": "2016-04-29 12:10",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "29",
+  "ftype": "text",
+  "host": "host.hospitallamerced.ar",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://host.hospitallamerced.ar/robots.txt",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://host.hospitallamerced.ar/",
+  "kw": "",
+  "preview": "text \u00b7 29 \u00b7 2016-04-29 12:10 \u00b7 in https://host.hospitallamerced.ar/",
+  "extra": "host: host.hospitallamerced.ar \u00b7 dir: https://host.hospitallamerced.ar/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://host.hospitallamerced.ar/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel3.txt",
+  "date": "1992-05-08 00:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "14K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel3.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 14K \u00b7 1992-05-08 00:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel1.txt.gz",
+  "date": "1992-05-07 22:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "8.6K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel1.txt.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 8.6K \u00b7 1992-05-07 22:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "achdtree.gif",
+  "date": "1992-12-30 09:21",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "15K",
+  "ftype": "image",
+  "host": "ftp.funet.fi",
+  "thumb": "https://ftp.funet.fi/pub/culture/occult/qabalah/misc/achdtree.gif",
+  "kind": "img",
+  "src": "https://ftp.funet.fi/pub/culture/occult/qabalah/misc/achdtree.gif",
+  "gated": true,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/misc/achdtree.gif",
+  "mime": "image/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "image \u00b7 15K \u00b7 1992-12-30 09:21 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/misc/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/misc/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/misc/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel2.txt",
+  "date": "1992-05-08 00:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "18K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel2.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 18K \u00b7 1992-05-08 00:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel1.txt",
+  "date": "1992-05-08 00:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "21K",
+  "ftype": "text",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel1.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "text \u00b7 21K \u00b7 1992-05-08 00:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel3.txt.gz",
+  "date": "1992-05-07 22:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "5.7K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel3.txt.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 5.7K \u00b7 1992-05-07 22:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "idel2.txt.gz",
+  "date": "1992-05-07 22:00",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "7.5K",
+  "ftype": "other",
+  "host": "ftp.funet.fi",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/idel2.txt.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.funet.fi/pub/culture/occult/",
+  "kw": "occult",
+  "preview": "other \u00b7 7.5K \u00b7 1992-05-07 22:00 \u00b7 in https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "extra": "host: ftp.funet.fi \u00b7 dir: https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.funet.fi/pub/culture/occult/qabalah/MosheIdel/"
+   ]
+  ],
+  "mined_at": "2026-12-10T09:57:07Z"
  }
 ]

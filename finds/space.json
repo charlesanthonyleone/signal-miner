@@ -6268,5 +6268,24 @@
   "extra": "center KSC \u00b7 nasa_id KSC-06pd0084 \u00b7 keywords Atlas V, Pluto, New Horizons",
   "module": "space",
   "mined_at": "2026-12-09T21:28:06Z"
+ },
+ {
+  "source": "NASA Images",
+  "title": "ARC-2007-ACD07-0152-041",
+  "date": "2007-08-13",
+  "dateLabel": "created",
+  "count": null,
+  "countLabel": "",
+  "kind": "img",
+  "depth": "800 m \u00b7 mesopelagic",
+  "mime": "image/jpeg",
+  "thumb": "https://images-assets.nasa.gov/image/ARC-2007-ACD07-0152-041/ARC-2007-ACD07-0152-041~thumb.jpg",
+  "src": "https://images-assets.nasa.gov/image/ARC-2007-ACD07-0152-041/ARC-2007-ACD07-0152-041~thumb.jpg",
+  "preview": "Perseid Meteor flight on Google's Gulfstream Aircraft. P.I. Peter Jenniskens, SETI Group and Rick Conrey, NASA Ames Exploration Academy",
+  "url": "https://images.nasa.gov/details/ARC-2007-ACD07-0152-041",
+  "query": "images-api.nasa.gov q=\"SETI\"",
+  "extra": "center ARC \u00b7 nasa_id ARC-2007-ACD07-0152-041 \u00b7 keywords Perseid Meteor flight, Peter Jeniskens, SETI Group",
+  "module": "space",
+  "mined_at": "2026-12-10T09:53:38Z"
  }
 ]
