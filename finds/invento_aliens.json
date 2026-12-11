@@ -2058,5 +2058,25 @@
   "inventor": "",
   "module": "aliens",
   "mined_at": "2026-12-09T21:31:19Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Anti-gravity loop heat pipe",
+  "date": "2014-02-26",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/CN203454874U/en",
+  "query": "google patents q=\"anti gravity\" before 1960",
+  "extra": "patent CN203454874U \u00b7 inventor \u674e\u70b3\u6797",
+  "patent_number": "CN203454874U",
+  "inventor": "\u674e\u70b3\u6797",
+  "module": "aliens",
+  "mined_at": "2026-12-11T06:23:09Z"
  }
 ]

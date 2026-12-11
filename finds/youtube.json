@@ -14998,5 +14998,35 @@
   "query": "ytsearch \"16mm film transfer 1976\" views<=500",
   "extra": "category: old film \u00b7 162s",
   "mined_at": "2026-12-10T09:53:41Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "Venice 1958 archive footage",
+  "date": "",
+  "dateLabel": "",
+  "count": 459,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/yEM9Jy2H0Vw/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/yEM9Jy2H0Vw",
+  "url": "https://www.youtube.com/watch?v=yEM9Jy2H0Vw",
+  "query": "ytsearch \"super 8 family film 1958\" views<=500",
+  "extra": "category: old film \u00b7 299s",
+  "mined_at": "2026-12-11T06:02:43Z"
+ },
+ {
+  "source": "YouTube",
+  "title": "Mom Ed Christmas 1958 8mm Transfer.",
+  "date": "",
+  "dateLabel": "",
+  "count": 170,
+  "countLabel": "views",
+  "thumb": "https://i.ytimg.com/vi/wmm5Wlz2-Tg/hqdefault.jpg",
+  "kind": "iframe",
+  "src": "https://www.youtube-nocookie.com/embed/wmm5Wlz2-Tg",
+  "url": "https://www.youtube.com/watch?v=wmm5Wlz2-Tg",
+  "query": "ytsearch \"super 8 family film 1958\" views<=500",
+  "extra": "category: old film \u00b7 232s",
+  "mined_at": "2026-12-11T06:02:43Z"
  }
 ]

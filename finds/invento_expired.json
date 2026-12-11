@@ -11198,5 +11198,25 @@
   "inventor": "James R. Hornsby, Jr.",
   "module": "expired",
   "mined_at": "2026-12-09T21:30:55Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Improved apparatus and method for a push up cereal cup",
+  "date": "2015-05-21",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/WO2015073578A1/en",
+  "query": "google patents q=\"improved apparatus\" cpc=A47G before 1980",
+  "extra": "patent WO2015073578A1 \u00b7 inventor Noah VILINSKY",
+  "patent_number": "WO2015073578A1",
+  "inventor": "Noah VILINSKY",
+  "module": "expired",
+  "mined_at": "2026-12-11T06:22:57Z"
  }
 ]

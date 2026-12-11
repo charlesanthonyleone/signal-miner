@@ -11078,5 +11078,25 @@
   "inventor": "Donald H. Healy",
   "module": "abandoned",
   "mined_at": "2026-12-10T10:02:51Z"
+ },
+ {
+  "source": "Google Patents",
+  "title": " Mechanical improvements to a personal vehicle",
+  "date": "2004-04-01",
+  "dateLabel": "published",
+  "count": null,
+  "countLabel": "",
+  "kind": "meta",
+  "mime": "patent/text",
+  "thumb": "",
+  "src": "",
+  "preview": "",
+  "url": "https://patents.google.com/patent/AU771788B2/en",
+  "query": "google patents q=\"vehicle\" cpc=B62K before 2000",
+  "extra": "patent AU771788B2 \u00b7 inventor Robert R. Ambrogi",
+  "patent_number": "AU771788B2",
+  "inventor": "Robert R. Ambrogi",
+  "module": "abandoned",
+  "mined_at": "2026-12-11T06:22:58Z"
  }
 ]
