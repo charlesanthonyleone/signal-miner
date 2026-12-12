@@ -109002,5 +109002,593 @@
    ]
   ],
   "mined_at": "2026-12-10T09:57:07Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "wait.php",
+  "date": "2026-10-29 16:05",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "17K",
+  "ftype": "other",
+  "host": "kunde-reich-paypal.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://kunde-reich-paypal.com/de/wait.php",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://kunde-reich-paypal.com/",
+  "kw": "",
+  "preview": "other \u00b7 17K \u00b7 2026-10-29 16:05 \u00b7 in https://kunde-reich-paypal.com/de/",
+  "extra": "host: kunde-reich-paypal.com \u00b7 dir: https://kunde-reich-paypal.com/de/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://kunde-reich-paypal.com/de/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "geo_debug.log",
+  "date": "2026-12-11 23:44",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "44K",
+  "ftype": "other",
+  "host": "kunde-reich-paypal.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://kunde-reich-paypal.com/de/geo_debug.log",
+  "mime": "other/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://kunde-reich-paypal.com/",
+  "kw": "",
+  "preview": "other \u00b7 44K \u00b7 2026-12-11 23:44 \u00b7 in https://kunde-reich-paypal.com/de/",
+  "extra": "host: kunde-reich-paypal.com \u00b7 dir: https://kunde-reich-paypal.com/de/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://kunde-reich-paypal.com/de/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "visitors.html",
+  "date": "2026-12-11 23:30",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "34K",
+  "ftype": "text",
+  "host": "kunde-reich-paypal.com",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://kunde-reich-paypal.com/de/visitors.html",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://kunde-reich-paypal.com/",
+  "kw": "",
+  "preview": "text \u00b7 34K \u00b7 2026-12-11 23:30 \u00b7 in https://kunde-reich-paypal.com/de/",
+  "extra": "host: kunde-reich-paypal.com \u00b7 dir: https://kunde-reich-paypal.com/de/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://kunde-reich-paypal.com/de/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "google7b9f0abcf9f697d2.html",
+  "date": "2026-12-11 22:06",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "53",
+  "ftype": "text",
+  "host": "www.atdiademas.com.mx",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://www.atdiademas.com.mx/google7b9f0abcf9f697d2.html",
+  "mime": "text/*",
+  "query": "urlscan 'Index of' sighting \u2192 https://www.atdiademas.com.mx/",
+  "kw": "",
+  "preview": "text \u00b7 53 \u00b7 2026-12-11 22:06 \u00b7 in https://www.atdiademas.com.mx/",
+  "extra": "host: www.atdiademas.com.mx \u00b7 dir: https://www.atdiademas.com.mx/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://www.atdiademas.com.mx/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "SHA256",
+  "date": "2025-04-10 19:10",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.3K",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/SHA256",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 1.3K \u00b7 2025-04-10 19:10 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "openiked-7.1.tar.gz.asc",
+  "date": "2022-05-23 13:48",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "228",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/openiked-7.1.tar.gz.asc",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 228 \u00b7 2022-05-23 13:48 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "BUILDINFO",
+  "date": "2026-05-09 13:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "54",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/BUILDINFO",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 54 \u00b7 2026-05-09 13:39 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "xfont79.tgz",
+  "date": "2026-05-09 20:03",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "22M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/xfont79.tgz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 22M \u00b7 2026-05-09 20:03 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "base79.tgz",
+  "date": "2026-05-09 12:46",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "157M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/base79.tgz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 157M \u00b7 2026-05-09 12:46 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "openiked-7.2.tar.gz",
+  "date": "2022-12-01 17:45",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "303K",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/openiked-7.2.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 303K \u00b7 2022-12-01 17:45 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "openiked-7.0-relnotes.txt",
+  "date": "2021-11-03 20:54",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.4K",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/openiked-7.0-relnotes.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 1.4K \u00b7 2021-11-03 20:54 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "miniroot-cubox-79.img",
+  "date": "2026-05-09 13:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "35M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/miniroot-cubox-79.img",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 35M \u00b7 2026-05-09 13:39 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "xserv79.tgz",
+  "date": "2026-05-09 20:03",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "4.6M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/xserv79.tgz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 4.6M \u00b7 2026-05-09 20:03 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "openiked-7.2.tar.gz.asc",
+  "date": "2022-12-01 20:46",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "228",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/openiked-7.2.tar.gz.asc",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 228 \u00b7 2022-12-01 20:46 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/OpenIKED/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "man79.tgz",
+  "date": "2026-05-09 12:48",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "8.2M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/man79.tgz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 8.2M \u00b7 2026-05-09 12:48 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "bsd",
+  "date": "2026-05-09 12:40",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "6.7M",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/bsd",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 6.7M \u00b7 2026-05-09 12:40 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "miniroot-nitrogen-79.img",
+  "date": "2026-05-09 13:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "35M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/miniroot-nitrogen-79.img",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 35M \u00b7 2026-05-09 13:39 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "index.txt",
+  "date": "2026-05-09 20:19",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "1.4K",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/index.txt",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 1.4K \u00b7 2026-05-09 20:19 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "bsd.rd",
+  "date": "2026-05-09 13:39",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "15M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/bsd.rd",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 15M \u00b7 2026-05-09 13:39 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/armv7/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "src.tar.gz",
+  "date": "2026-05-06 14:40",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "195M",
+  "ftype": "other",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/src.tar.gz",
+  "mime": "other/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "other \u00b7 195M \u00b7 2026-05-06 14:40 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
+ },
+ {
+  "source": "Open Directory",
+  "title": "ANNOUNCEMENT",
+  "date": "2026-05-14 04:35",
+  "dateLabel": "listed",
+  "count": null,
+  "countLabel": "",
+  "size": "62K",
+  "ftype": "text",
+  "host": "ftp.uni-stuttgart.de",
+  "thumb": "",
+  "kind": "link",
+  "src": "",
+  "gated": false,
+  "url": "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/ANNOUNCEMENT",
+  "mime": "text/*",
+  "query": "random descent from https://ftp.uni-stuttgart.de/pub/",
+  "kw": "",
+  "preview": "text \u00b7 62K \u00b7 2026-05-14 04:35 \u00b7 in https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/",
+  "extra": "host: ftp.uni-stuttgart.de \u00b7 dir: https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/",
+  "links": [
+   [
+    "parent dir \u2197",
+    "https://ftp.uni-stuttgart.de/pub/OpenBSD/7.9/"
+   ]
+  ],
+  "mined_at": "2026-12-11T23:46:05Z"
  }
 ]

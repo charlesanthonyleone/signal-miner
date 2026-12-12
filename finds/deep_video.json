@@ -34964,5 +34964,25 @@
   "preview": "MOV2.avi \u00b7 12M \u00b7 in https://cim.mcgill.ca/~rmsl/Index/Movies/",
   "extra": "open directory on cim.mcgill.ca",
   "mined_at": "2026-12-10T10:02:50Z"
+ },
+ {
+  "source": "Open Directory (index)",
+  "title": "video_parking.mp4",
+  "date": "2012-10-16",
+  "dateLabel": "modified",
+  "count": null,
+  "countLabel": "",
+  "size": "2.0M",
+  "ftype": "video/mp4",
+  "host": "cim.mcgill.ca",
+  "gated": true,
+  "thumb": "",
+  "kind": "video",
+  "src": "https://cim.mcgill.ca/~rmsl/Index/Movies/video_parking.mp4",
+  "url": "https://cim.mcgill.ca/~rmsl/Index/Movies/video_parking.mp4",
+  "query": "open-directory index (odbig) video extensions",
+  "preview": "video_parking.mp4 \u00b7 2.0M \u00b7 in https://cim.mcgill.ca/~rmsl/Index/Movies/",
+  "extra": "open directory on cim.mcgill.ca",
+  "mined_at": "2026-12-11T23:54:15Z"
  }
 ]
